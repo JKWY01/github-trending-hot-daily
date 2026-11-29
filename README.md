@@ -2,7 +2,7 @@
 
 > ⚡️ **全网开源项目实时火线榜 · 每日/每周/每月点火爆发与黑马排位权威归档**。
 > 🌐 实时在线交互看板（支持 34 张多维榜单与 16 种国际语言）：**[https://git.zoyku.com](https://git.zoyku.com)**
-> 📅 **最新归档日期**：`2026-10-31` · 更新时间：`2026-10-31 12:00:00 UTC`
+> 📅 **最新归档日期**：`2026-10-31` · 更新时间：`2026-10-31 18:00:00 UTC`
 
 [![GitHub Hot Daily](https://img.shields.io/static/v1?label=ZOYKU&message=Hot%20Board&color=blue&style=for-the-badge&logo=github)](https://git.zoyku.com)
 [![Weekly Report](https://img.shields.io/static/v1?label=Weekly%20Surge&message=2026-W44&color=orange&style=for-the-badge)](./weekly/2026/2026-W44.md)
@@ -31,7 +31,7 @@
 ### 1. 核心十大基准榜单 (10 Base Leaderboards)
 | 榜单名称 | 标识符 | 核心特征 | 榜首项目 (Top 1) | 在线实时直达 |
 | :--- | :---: | :--- | :--- | :---: |
-| **[周冲刺榜](https://git.zoyku.com/zh/boards/weekly)** | `weekly` | 7日净增动能最高 | [indie/dark-horse](https://git.zoyku.com/zh/repo/indie/dark-horse) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/weekly) |
+| **[周冲刺榜](https://git.zoyku.com/zh/boards/weekly)** | `weekly` | 7日净增动能最高 | [ly05010419/MacNativeGames](https://git.zoyku.com/zh/repo/ly05010419/macnativegames) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/weekly) |
 | **[月度风云榜](https://git.zoyku.com/zh/boards/monthly)** | `monthly` | 30日持续领跑 | [indie/dark-horse](https://git.zoyku.com/zh/repo/indie/dark-horse) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/monthly) |
 | **[全球总榜 Top 100](https://git.zoyku.com/zh/boards/overall)** | `overall` | 历史累积规模总顶峰 | [codecrafters-io/build-your-own-x](https://git.zoyku.com/zh/repo/codecrafters-io/build-your-own-x) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/overall) |
 | **[年度新星榜](https://git.zoyku.com/zh/boards/annual)** | `annual` | 本年度高潜力爆发 | [morluto/rea](https://git.zoyku.com/zh/repo/morluto/rea) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/annual) |
@@ -59,77 +59,98 @@
 ## 🚀 本周飙升榜 Top 30 (Weekly Surge)
 > 近 7 天获星绝对增量最高的爆发力开源项目：
 
-### 🥇 #1 [indie/dark-horse](https://git.zoyku.com/zh/repo/indie/dark-horse)
-> Fast emerging dark horse CLI
+### 🥇 #1 [ly05010419/MacNativeGames](https://git.zoyku.com/zh/repo/ly05010419/macnativegames)
+> ly05010419/MacNativeGames open-source repository on GitHub
 
-<a href="https://git.zoyku.com/zh/repo/indie/dark-horse" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/ly05010419/macnativegames" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/indie/dark-horse?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - indie/dark-horse" src="https://git.zoyku.com/api/badge/card/indie/dark-horse?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/ly05010419/MacNativeGames?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - ly05010419/MacNativeGames" src="https://git.zoyku.com/api/badge/card/ly05010419/MacNativeGames?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `rust` · **总星标**: `2.5k (2,550 Stars)` · **近期增长**: `+2.5k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/indie/dark-horse) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=indie%2Fdark-horse) · [💻 GitHub 源码](https://github.com/indie/dark-horse)
+- **主要语言**: `c` · **总星标**: `6.4k (6,434 Stars)` · **近期增长**: `+2.0k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/ly05010419/macnativegames) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=ly05010419%2FMacNativeGames) · [💻 GitHub 源码](https://github.com/ly05010419/MacNativeGames)
 
-### 🥈 #2 [org-0/project-0](https://git.zoyku.com/zh/repo/org-0/project-0)
-> High performance javascript framework
+### 🥈 #2 [xiaoyang111222/cn-math-taxonomy](https://git.zoyku.com/zh/repo/xiaoyang111222/cn-math-taxonomy)
+> xiaoyang111222/cn-math-taxonomy open-source repository on GitHub
 
-<a href="https://git.zoyku.com/zh/repo/org-0/project-0" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/xiaoyang111222/cn-math-taxonomy" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/org-0/project-0?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - org-0/project-0" src="https://git.zoyku.com/api/badge/card/org-0/project-0?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/xiaoyang111222/cn-math-taxonomy?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - xiaoyang111222/cn-math-taxonomy" src="https://git.zoyku.com/api/badge/card/xiaoyang111222/cn-math-taxonomy?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `javascript` · **总星标**: `10.8k (10,800 Stars)` · **近期增长**: `+800 stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-0/project-0) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-0%2Fproject-0) · [💻 GitHub 源码](https://github.com/org-0/project-0)
+- **主要语言**: `python` · **总星标**: `4.0k (3,970 Stars)` · **近期增长**: `+1.8k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/xiaoyang111222/cn-math-taxonomy) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=xiaoyang111222%2Fcn-math-taxonomy) · [💻 GitHub 源码](https://github.com/xiaoyang111222/cn-math-taxonomy)
 
-### 🥉 #3 [org-1/project-1](https://git.zoyku.com/zh/repo/org-1/project-1)
-> High performance typescript framework
+### 🥉 #3 [aicodeking/leanrea](https://git.zoyku.com/zh/repo/aicodeking/leanrea)
+> aicodeking/leanrea open-source repository on GitHub
 
-<a href="https://git.zoyku.com/zh/repo/org-1/project-1" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/aicodeking/leanrea" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/org-1/project-1?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - org-1/project-1" src="https://git.zoyku.com/api/badge/card/org-1/project-1?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/aicodeking/leanrea?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - aicodeking/leanrea" src="https://git.zoyku.com/api/badge/card/aicodeking/leanrea?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `typescript` · **总星标**: `10.3k (10,250 Stars)` · **近期增长**: `+750 stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-1/project-1) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-1%2Fproject-1) · [💻 GitHub 源码](https://github.com/org-1/project-1)
+- **主要语言**: `python` · **总星标**: `2.8k (2,769 Stars)` · **近期增长**: `+1.4k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/aicodeking/leanrea) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=aicodeking%2Fleanrea) · [💻 GitHub 源码](https://github.com/aicodeking/leanrea)
 
-### ⭐ #4 [org-2/project-2](https://git.zoyku.com/zh/repo/org-2/project-2)
-> High performance python framework
+### ⭐ #4 [simbasjungles/free-my-tv](https://git.zoyku.com/zh/repo/simbasjungles/free-my-tv)
+> simbasjungles/free-my-tv open-source repository on GitHub
 
-<a href="https://git.zoyku.com/zh/repo/org-2/project-2" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/simbasjungles/free-my-tv" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/org-2/project-2?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - org-2/project-2" src="https://git.zoyku.com/api/badge/card/org-2/project-2?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/simbasjungles/free-my-tv?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - simbasjungles/free-my-tv" src="https://git.zoyku.com/api/badge/card/simbasjungles/free-my-tv?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `python` · **总星标**: `9.7k (9,700 Stars)` · **近期增长**: `+700 stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-2/project-2) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-2%2Fproject-2) · [💻 GitHub 源码](https://github.com/org-2/project-2)
+- **主要语言**: `java` · **总星标**: `4.7k (4,735 Stars)` · **近期增长**: `+1.4k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/simbasjungles/free-my-tv) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=simbasjungles%2Ffree-my-tv) · [💻 GitHub 源码](https://github.com/simbasjungles/free-my-tv)
 
-### ⭐ #5 [org-3/project-3](https://git.zoyku.com/zh/repo/org-3/project-3)
-> High performance go framework
+### ⭐ #5 [JoasASantos/REA-Prompts](https://git.zoyku.com/zh/repo/joasasantos/rea-prompts)
+> JoasASantos/REA-Prompts open-source repository on GitHub
 
-<a href="https://git.zoyku.com/zh/repo/org-3/project-3" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/joasasantos/rea-prompts" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/org-3/project-3?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - org-3/project-3" src="https://git.zoyku.com/api/badge/card/org-3/project-3?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/JoasASantos/REA-Prompts?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - JoasASantos/REA-Prompts" src="https://git.zoyku.com/api/badge/card/JoasASantos/REA-Prompts?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `go` · **总星标**: `9.2k (9,150 Stars)` · **近期增长**: `+650 stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-3/project-3) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-3%2Fproject-3) · [💻 GitHub 源码](https://github.com/org-3/project-3)
+- **主要语言**: `Other` · **总星标**: `2.6k (2,618 Stars)` · **近期增长**: `+1.1k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/joasasantos/rea-prompts) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=JoasASantos%2FREA-Prompts) · [💻 GitHub 源码](https://github.com/JoasASantos/REA-Prompts)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 7天绝对增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #6 | [**org-4/project-4**](https://git.zoyku.com/zh/repo/org-4/project-4) | `rust` | ⭐ 8.6k | `+600` | High performance rust framework |
-| #7 | [**org-5/project-5**](https://git.zoyku.com/zh/repo/org-5/project-5) | `java` | ⭐ 8.1k | `+550` | High performance java framework |
-| #8 | [**org-6/project-6**](https://git.zoyku.com/zh/repo/org-6/project-6) | `c` | ⭐ 7.5k | `+500` | High performance c framework |
-| #9 | [**org-7/project-7**](https://git.zoyku.com/zh/repo/org-7/project-7) | `c++` | ⭐ 7.0k | `+450` | High performance c++ framework |
+| #6 | [**thesysdev/openui**](https://git.zoyku.com/zh/repo/thesysdev/openui) | `typescript` | ⭐ 14.2k | `+1.1k` | thesysdev/openui open-source repository on GitHub |
+| #7 | [**Folkbench/folkbench**](https://git.zoyku.com/zh/repo/folkbench/folkbench) | `rust` | ⭐ 3.7k | `+1.0k` | Folkbench/folkbench open-source repository on GitHub |
+| #8 | [**deepopen-com/deepopen**](https://git.zoyku.com/zh/repo/deepopen-com/deepopen) | `python` | ⭐ 3.1k | `+1.0k` | deepopen-com/deepopen open-source repository on GitHub |
+| #9 | [**AhmadHassan-BTed/.github**](https://git.zoyku.com/zh/repo/ahmadhassan-bted/.github) | `Other` | ⭐ 2.5k | `+965` | AhmadHassan-BTed/.github open-source repository on GitHub |
+| #10 | [**mmparko/dsh-purge**](https://git.zoyku.com/zh/repo/mmparko/dsh-purge) | `javascript` | ⭐ 2.4k | `+960` | mmparko/dsh-purge open-source repository on GitHub |
+| #11 | [**monid-ai/monid**](https://git.zoyku.com/zh/repo/monid-ai/monid) | `typescript` | ⭐ 6.7k | `+954` | monid-ai/monid open-source repository on GitHub |
+| #12 | [**AhmadHassan-BTed/Jantt**](https://git.zoyku.com/zh/repo/ahmadhassan-bted/jantt) | `typescript` | ⭐ 4.4k | `+953` | AhmadHassan-BTed/Jantt open-source repository on GitHub |
+| #13 | [**kajisho5/ffmpeg-skill**](https://git.zoyku.com/zh/repo/kajisho5/ffmpeg-skill) | `python` | ⭐ 3.0k | `+937` | kajisho5/ffmpeg-skill open-source repository on GitHub |
+| #14 | [**AhmadHassan-BTed/OpenHeart**](https://git.zoyku.com/zh/repo/ahmadhassan-bted/openheart) | `rust` | ⭐ 4.3k | `+920` | AhmadHassan-BTed/OpenHeart open-source repository on GitHub |
+| #15 | [**yi1108/printfilm**](https://git.zoyku.com/zh/repo/yi1108/printfilm) | `python` | ⭐ 7.1k | `+910` | yi1108/printfilm open-source repository on GitHub |
+| #16 | [**microsoft/skill-recorder**](https://git.zoyku.com/zh/repo/microsoft/skill-recorder) | `typescript` | ⭐ 5.2k | `+895` | microsoft/skill-recorder open-source repository on GitHub |
+| #17 | [**openfilm/openfilm**](https://git.zoyku.com/zh/repo/openfilm/openfilm) | `typescript` | ⭐ 3.0k | `+861` | openfilm/openfilm open-source repository on GitHub |
+| #18 | [**AhmadHassan-BTed/ShopifyAutoAuth**](https://git.zoyku.com/zh/repo/ahmadhassan-bted/shopifyautoauth) | `python` | ⭐ 3.2k | `+849` | AhmadHassan-BTed/ShopifyAutoAuth open-source repository on GitHub |
+| #19 | [**AhmadHassan-BTed/MotionShot**](https://git.zoyku.com/zh/repo/ahmadhassan-bted/motionshot) | `Other` | ⭐ 3.2k | `+829` | AhmadHassan-BTed/MotionShot open-source repository on GitHub |
+| #20 | [**PC2005-cloud/dsh-pet**](https://git.zoyku.com/zh/repo/pc2005-cloud/dsh-pet) | `typescript` | ⭐ 4.3k | `+787` | PC2005-cloud/dsh-pet open-source repository on GitHub |
+| #21 | [**Fei2411/DeepSeek-Bot**](https://git.zoyku.com/zh/repo/fei2411/deepseek-bot) | `Other` | ⭐ 3.8k | `+769` | Fei2411/DeepSeek-Bot open-source repository on GitHub |
+| #22 | [**Leonxlnx/earshot**](https://git.zoyku.com/zh/repo/leonxlnx/earshot) | `python` | ⭐ 2.9k | `+710` | Leonxlnx/earshot open-source repository on GitHub |
+| #23 | [**vxcontrol/pentagi**](https://git.zoyku.com/zh/repo/vxcontrol/pentagi) | `go` | ⭐ 32.7k | `+703` | vxcontrol/pentagi open-source repository on GitHub |
+| #24 | [**memvid/memvid**](https://git.zoyku.com/zh/repo/memvid/memvid) | `rust` | ⭐ 17.3k | `+697` | memvid/memvid open-source repository on GitHub |
+| #25 | [**ahujasid/mcp-for-blender**](https://git.zoyku.com/zh/repo/ahujasid/mcp-for-blender) | `python` | ⭐ 32.7k | `+686` | ahujasid/mcp-for-blender open-source repository on GitHub |
+| #26 | [**Jakeschincariol/youtube-agent-skill**](https://git.zoyku.com/zh/repo/jakeschincariol/youtube-agent-skill) | `python` | ⭐ 3.0k | `+665` | Jakeschincariol/youtube-agent-skill open-source repository on GitHub |
+| #27 | [**ccch1mneyyy/dsh-TUI**](https://git.zoyku.com/zh/repo/ccch1mneyyy/dsh-tui) | `typescript` | ⭐ 5.9k | `+635` | ccch1mneyyy/dsh-TUI open-source repository on GitHub |
+| #28 | [**kuafuai/andee**](https://git.zoyku.com/zh/repo/kuafuai/andee) | `Other` | ⭐ 3.1k | `+634` | kuafuai/andee open-source repository on GitHub |
+| #29 | [**egoist/mygo**](https://git.zoyku.com/zh/repo/egoist/mygo) | `go` | ⭐ 3.2k | `+574` | egoist/mygo open-source repository on GitHub |
+| #30 | [**storytold/gridcraft**](https://git.zoyku.com/zh/repo/storytold/gridcraft) | `rust` | ⭐ 6.8k | `+564` | storytold/gridcraft open-source repository on GitHub |
 
 ---
 
@@ -150,7 +171,7 @@
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/indie/dark-horse) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=indie%2Fdark-horse) · [💻 GitHub 源码](https://github.com/indie/dark-horse)
 
 ### 🥈 #2 [org-0/project-0](https://git.zoyku.com/zh/repo/org-0/project-0)
-> High performance javascript framework
+> Retry fixture
 
 <a href="https://git.zoyku.com/zh/repo/org-0/project-0" target="_blank" rel="noopener noreferrer">
   <picture>
@@ -159,7 +180,7 @@
   </picture>
 </a>
 
-- **主要语言**: `javascript` · **总星标**: `10.8k (10,800 Stars)` · **近期增长**: `+800 stars`
+- **主要语言**: `javascript` · **总星标**: `11.1k (11,100 Stars)` · **近期增长**: `+1.1k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-0/project-0) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-0%2Fproject-0) · [💻 GitHub 源码](https://github.com/org-0/project-0)
 
 ### 🥉 #3 [org-1/project-1](https://git.zoyku.com/zh/repo/org-1/project-1)
@@ -395,7 +416,7 @@
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/indie/dark-horse) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=indie%2Fdark-horse) · [💻 GitHub 源码](https://github.com/indie/dark-horse)
 
 ### 🥈 #2 [org-0/project-0](https://git.zoyku.com/zh/repo/org-0/project-0)
-> High performance javascript framework
+> Retry fixture
 
 <a href="https://git.zoyku.com/zh/repo/org-0/project-0" target="_blank" rel="noopener noreferrer">
   <picture>
@@ -404,7 +425,7 @@
   </picture>
 </a>
 
-- **主要语言**: `javascript` · **总星标**: `10.8k (10,800 Stars)` · **近期增长**: `+800 stars`
+- **主要语言**: `javascript` · **总星标**: `11.1k (11,100 Stars)` · **近期增长**: `+1.1k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/org-0/project-0) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=org-0%2Fproject-0) · [💻 GitHub 源码](https://github.com/org-0/project-0)
 
 ### 🥉 #3 [org-1/project-1](https://git.zoyku.com/zh/repo/org-1/project-1)
@@ -552,7 +573,7 @@
 ### 🔹 JAVASCRIPT
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**org-0/project-0**](https://git.zoyku.com/zh/repo/org-0/project-0) | `javascript` | ⭐ 10.8k | `+800` | High performance javascript framework |
+| #1 | [**org-0/project-0**](https://git.zoyku.com/zh/repo/org-0/project-0) | `javascript` | ⭐ 11.1k | `+1.1k` | Retry fixture |
 
 ### 🔹 TYPESCRIPT
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
