@@ -2,12 +2,12 @@
 
 > ⚡️ **全网开源项目实时火线榜 · 每日/每周/每月点火爆发与黑马排位权威归档**。
 > 🌐 实时在线交互看板（支持 34 张多维榜单与 16 种国际语言）：**[https://git.zoyku.com](https://git.zoyku.com)**
-> 📅 **最新归档日期**：`2026-12-08` · 更新时间：`2026-12-08 19:56:33 UTC`
+> 📅 **最新归档日期**：`2026-12-09` · 更新时间：`2026-12-09 01:56:34 UTC`
 
 [![GitHub Hot Daily](https://img.shields.io/static/v1?label=ZOYKU&message=Hot%20Board&color=blue&style=for-the-badge&logo=github)](https://git.zoyku.com)
 [![Weekly Report](https://img.shields.io/static/v1?label=Weekly%20Surge&message=2026-W50&color=orange&style=for-the-badge)](./weekly/2026/2026-W50.md)
 [![Monthly Picks](https://img.shields.io/static/v1?label=Monthly%20Picks&message=2026-12&color=blueviolet&style=for-the-badge)](https://git.zoyku.com/zh/boards/monthly)
-[![Daily Archive](https://img.shields.io/static/v1?label=Daily%20Archive&message=2026-12-08&color=brightgreen&style=for-the-badge)](./daily/2026/2026-12/2026-12-08.md)
+[![Daily Archive](https://img.shields.io/static/v1?label=Daily%20Archive&message=2026-12-09&color=brightgreen&style=for-the-badge)](./daily/2026/2026-12/2026-12-09.md)
 
 ---
 
@@ -35,12 +35,12 @@
 | **[月度风云榜](https://git.zoyku.com/zh/boards/monthly)** | `monthly` | 30日持续领跑 | [morluto/rea](https://git.zoyku.com/zh/repo/morluto/rea) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/monthly) |
 | **[全球总榜 Top 100](https://git.zoyku.com/zh/boards/overall)** | `overall` | 历史累积规模总顶峰 | [codecrafters-io/build-your-own-x](https://git.zoyku.com/zh/repo/codecrafters-io/build-your-own-x) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/overall) |
 | **[年度新星榜](https://git.zoyku.com/zh/boards/annual)** | `annual` | 本年度高潜力爆发 | [morluto/rea](https://git.zoyku.com/zh/repo/morluto/rea) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/annual) |
-| **[潜力飙升榜](https://git.zoyku.com/zh/boards/rising)** | `rising` | 24h动能增速飙升 | [n8n-io/nod](https://git.zoyku.com/zh/repo/n8n-io/nod) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/rising) |
-| **[黑马破局榜](https://git.zoyku.com/zh/boards/dark)** | `dark` | 低基数高倍率增速奇迹 | [yoslo59/trellis-studio](https://git.zoyku.com/zh/repo/yoslo59/trellis-studio) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/dark) |
-| **[沉睡明珠榜](https://git.zoyku.com/zh/boards/overlooked)** | `overlooked` | 高价值沉淀被忽视宝藏 | [0kzh/glisse](https://git.zoyku.com/zh/repo/0kzh/glisse) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/overlooked) |
+| **[潜力飙升榜](https://git.zoyku.com/zh/boards/rising)** | `rising` | 24h动能增速飙升 | [minglink/dsh-jailbreak-workflow](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/rising) |
+| **[黑马破局榜](https://git.zoyku.com/zh/boards/dark)** | `dark` | 低基数高倍率增速奇迹 | [lumineresearch/lumine2](https://git.zoyku.com/zh/repo/lumineresearch/lumine2) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/dark) |
+| **[沉睡明珠榜](https://git.zoyku.com/zh/boards/overlooked)** | `overlooked` | 高价值沉淀被忽视宝藏 | [minglink/dsh-jailbreak-workflow](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/overlooked) |
 | **[烈火争鸣榜](https://git.zoyku.com/zh/boards/controversial)** | `controversial` | 高热度话题争议讨论 | [google/it-cert-automation-practice](https://git.zoyku.com/zh/repo/google/it-cert-automation-practice) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/controversial) |
 | **[二创衍生榜](https://git.zoyku.com/zh/boards/forks)** | `forks` | Fork 比例与魔改率最高 | [jtleek/datasharing](https://git.zoyku.com/zh/repo/jtleek/datasharing) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/forks) |
-| **[里程碑跃进榜](https://git.zoyku.com/zh/boards/milestone)** | `milestone` | 即将冲破 1k/10k/100k 关口 | [nvlabs/sana](https://git.zoyku.com/zh/repo/nvlabs/sana) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/milestone) |
+| **[里程碑跃进榜](https://git.zoyku.com/zh/boards/milestone)** | `milestone` | 即将冲破 1k/10k/100k 关口 | [kanboard/kanboard](https://git.zoyku.com/zh/repo/kanboard/kanboard) | [查看实时榜单 ↗](https://git.zoyku.com/zh/boards/milestone) |
 
 ### 2. 八大主流编程语言垂直专榜 (24 Language-Faceted Boards)
 | 编程语言 | 本周爆发专榜 (Weekly) | 月度风云专榜 (Monthly) | 语言总榜 (Overall) |
@@ -69,7 +69,7 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `166.2k (166,184 Stars)` · **近期增长**: `+17.0k stars`
+- **主要语言**: `TypeScript` · **总星标**: `166.7k (166,658 Stars)` · **近期增长**: `+15.3k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/stablyai/orca) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=stablyai%2Forca) · [💻 GitHub 源码](https://github.com/stablyai/orca)
 
 ### 🥈 #2 [niko1221/strata](https://git.zoyku.com/zh/repo/niko1221/strata)
@@ -82,7 +82,7 @@
   </picture>
 </a>
 
-- **主要语言**: `C++` · **总星标**: `57.6k (57,613 Stars)` · **近期增长**: `+7.8k stars`
+- **主要语言**: `C++` · **总星标**: `57.8k (57,842 Stars)` · **近期增长**: `+7.8k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/niko1221/strata) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=niko1221%2Fstrata) · [💻 GitHub 源码](https://github.com/niko1221/strata)
 
 ### 🥉 #3 [morluto/rea](https://git.zoyku.com/zh/repo/morluto/rea)
@@ -95,7 +95,7 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `493.6k (493,561 Stars)` · **近期增长**: `+7.6k stars`
+- **主要语言**: `TypeScript` · **总星标**: `493.7k (493,749 Stars)` · **近期增长**: `+6.6k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/morluto/rea) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=morluto%2Frea) · [💻 GitHub 源码](https://github.com/morluto/rea)
 
 ### ⭐ #4 [voltagent/awesome-design-md](https://git.zoyku.com/zh/repo/voltagent/awesome-design-md)
@@ -108,7 +108,7 @@
   </picture>
 </a>
 
-- **主要语言**: `Other` · **总星标**: `137.4k (137,435 Stars)` · **近期增长**: `+7.2k stars`
+- **主要语言**: `Other` · **总星标**: `137.6k (137,580 Stars)` · **近期增长**: `+6.4k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/voltagent/awesome-design-md) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=voltagent%2Fawesome-design-md) · [💻 GitHub 源码](https://github.com/voltagent/awesome-design-md)
 
 ### ⭐ #5 [baarai/artex](https://git.zoyku.com/zh/repo/baarai/artex)
@@ -121,36 +121,36 @@
   </picture>
 </a>
 
-- **主要语言**: `Go` · **总星标**: `34.8k (34,791 Stars)` · **近期增长**: `+6.5k stars`
+- **主要语言**: `Go` · **总星标**: `34.9k (34,928 Stars)` · **近期增长**: `+5.2k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/baarai/artex) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=baarai%2Fartex) · [💻 GitHub 源码](https://github.com/baarai/artex)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 7天绝对增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #6 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.8k | `+5.7k` | Skills for Real Engineers. Straight from my .agents directory. |
-| #7 | [**elementalsouls/claude-bughunter**](https://git.zoyku.com/zh/repo/elementalsouls/claude-bughunter) | `Python` | ⭐ 36.7k | `+5.2k` | A Claude Code skill bundle for bug hunting and external red-team work - 85  |
-| #8 | [**ccch1mneyyy/dsh-go**](https://git.zoyku.com/zh/repo/ccch1mneyyy/dsh-go) | `Dart` | ⭐ 40.8k | `+4.7k` | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| #9 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.2k | `+4.3k` | Makes your AI agent think like the laziest senior dev in the room. The best |
-| #10 | [**janestreet/agent_skills**](https://git.zoyku.com/zh/repo/janestreet/agent_skills) | `Other` | ⭐ 17.8k | `+4.2k` | Agent skills |
-| #11 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.1k | `+4.2k` | An AI skill that provides design intelligence for building professional UI/ |
-| #12 | [**ersinkoc/phonebox**](https://git.zoyku.com/zh/repo/ersinkoc/phonebox) | `JavaScript` | ⭐ 14.2k | `+4.2k` | Turn an old Android phone into a customizable desk panel and touch control  |
-| #13 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+4.1k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
-| #14 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.3k | `+3.9k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
-| #15 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.0k | `+3.9k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
-| #16 | [**lukasz-madon/awesome-remote-job**](https://git.zoyku.com/zh/repo/lukasz-madon/awesome-remote-job) | `Other` | ⭐ 55.1k | `+3.7k` | A curated list of awesome remote jobs and resources. Inspired by https://gi |
-| #17 | [**cathrynlavery/diagram-design**](https://git.zoyku.com/zh/repo/cathrynlavery/diagram-design) | `HTML` | ⭐ 80.7k | `+3.7k` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fa |
-| #18 | [**sindresorhus/awesome**](https://git.zoyku.com/zh/repo/sindresorhus/awesome) | `Other` | ⭐ 549.5k | `+3.6k` | Awesome lists about all kinds of interesting topics [NOTE: Pull requests ar |
-| #19 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.5k | `+3.6k` | Craft Anything: understand how any software works, and craft your own. |
-| #20 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 12.9k | `+3.5k` | Open source inference engine that spreads models across your GPU, RAM, and  |
-| #21 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.3k | `+3.5k` | The #1 agentic social search engine. AI agent skill that researches any top |
-| #22 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.1k | `+3.5k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
-| #23 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.5k | `+3.5k` | Open-source AI video editor: edit your own footage, or create and remake an |
-| #24 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.6k | `+3.2k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
-| #25 | [**zhouxiaoka/autoclip**](https://git.zoyku.com/zh/repo/zhouxiaoka/autoclip) | `Python` | ⭐ 23.3k | `+3.2k` | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & M |
-| #26 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.1k | `+3.0k` | Agent skills that give coding agents taste: art direction, reference images |
-| #27 | [**xerj-org/xerj**](https://git.zoyku.com/zh/repo/xerj-org/xerj) | `Rust` | ⭐ 26.1k | `+3.0k` | AI search engine and MCP server for bots and agents. One Rust binary indexe |
-| #28 | [**heydamir/unslop**](https://git.zoyku.com/zh/repo/heydamir/unslop) | `JavaScript` | ⭐ 27.7k | `+2.9k` | A Claude skill that turns vibecoded, AI-looking UI into a designed interfac |
-| #29 | [**kunkundi/crossdesk**](https://git.zoyku.com/zh/repo/kunkundi/crossdesk) | `C++` | ⭐ 12.7k | `+2.8k` | A lightweight, cross-platform remote desktop software with support for Web  |
-| #30 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.6k | `+2.7k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
+| #6 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.9k | `+5.1k` | Skills for Real Engineers. Straight from my .agents directory. |
+| #7 | [**ccch1mneyyy/dsh-go**](https://git.zoyku.com/zh/repo/ccch1mneyyy/dsh-go) | `Dart` | ⭐ 40.9k | `+4.0k` | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| #8 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+3.9k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
+| #9 | [**elementalsouls/claude-bughunter**](https://git.zoyku.com/zh/repo/elementalsouls/claude-bughunter) | `Python` | ⭐ 36.8k | `+3.8k` | A Claude Code skill bundle for bug hunting and external red-team work - 85  |
+| #10 | [**janestreet/agent_skills**](https://git.zoyku.com/zh/repo/janestreet/agent_skills) | `Other` | ⭐ 17.8k | `+3.8k` | Agent skills |
+| #11 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.3k | `+3.7k` | Makes your AI agent think like the laziest senior dev in the room. The best |
+| #12 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 13.2k | `+3.7k` | Open source inference engine that spreads models across your GPU, RAM, and  |
+| #13 | [**lukasz-madon/awesome-remote-job**](https://git.zoyku.com/zh/repo/lukasz-madon/awesome-remote-job) | `Other` | ⭐ 55.1k | `+3.7k` | A curated list of awesome remote jobs and resources. Inspired by https://gi |
+| #14 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.2k | `+3.7k` | An AI skill that provides design intelligence for building professional UI/ |
+| #15 | [**ersinkoc/phonebox**](https://git.zoyku.com/zh/repo/ersinkoc/phonebox) | `JavaScript` | ⭐ 14.3k | `+3.6k` | Turn an old Android phone into a customizable desk panel and touch control  |
+| #16 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.6k | `+3.2k` | Craft Anything: understand how any software works, and craft your own. |
+| #17 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.1k | `+3.2k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
+| #18 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.4k | `+3.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
+| #19 | [**sindresorhus/awesome**](https://git.zoyku.com/zh/repo/sindresorhus/awesome) | `Other` | ⭐ 549.7k | `+3.2k` | Awesome lists about all kinds of interesting topics [NOTE: Pull requests ar |
+| #20 | [**cathrynlavery/diagram-design**](https://git.zoyku.com/zh/repo/cathrynlavery/diagram-design) | `HTML` | ⭐ 80.8k | `+3.0k` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fa |
+| #21 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.2k | `+3.0k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
+| #22 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.4k | `+2.9k` | The #1 agentic social search engine. AI agent skill that researches any top |
+| #23 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.7k | `+2.9k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
+| #24 | [**xerj-org/xerj**](https://git.zoyku.com/zh/repo/xerj-org/xerj) | `Rust` | ⭐ 26.3k | `+2.9k` | AI search engine and MCP server for bots and agents. One Rust binary indexe |
+| #25 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.6k | `+2.9k` | Open-source AI video editor: edit your own footage, or create and remake an |
+| #26 | [**heydamir/unslop**](https://git.zoyku.com/zh/repo/heydamir/unslop) | `JavaScript` | ⭐ 27.8k | `+2.6k` | A Claude skill that turns vibecoded, AI-looking UI into a designed interfac |
+| #27 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.2k | `+2.6k` | Agent skills that give coding agents taste: art direction, reference images |
+| #28 | [**zhouxiaoka/autoclip**](https://git.zoyku.com/zh/repo/zhouxiaoka/autoclip) | `Python` | ⭐ 23.4k | `+2.5k` | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & M |
+| #29 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.7k | `+2.4k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
+| #30 | [**andrewyng/openworker**](https://git.zoyku.com/zh/repo/andrewyng/openworker) | `Python` | ⭐ 22.2k | `+2.4k` | — |
 
 ---
 
@@ -167,7 +167,7 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `493.6k (493,561 Stars)` · **近期增长**: `+50.3k stars`
+- **主要语言**: `TypeScript` · **总星标**: `493.7k (493,749 Stars)` · **近期增长**: `+47.3k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/morluto/rea) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=morluto%2Frea) · [💻 GitHub 源码](https://github.com/morluto/rea)
 
 ### 🥈 #2 [stablyai/orca](https://git.zoyku.com/zh/repo/stablyai/orca)
@@ -180,7 +180,7 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `166.2k (166,184 Stars)` · **近期增长**: `+47.0k stars`
+- **主要语言**: `TypeScript` · **总星标**: `166.7k (166,658 Stars)` · **近期增长**: `+46.4k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/stablyai/orca) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=stablyai%2Forca) · [💻 GitHub 源码](https://github.com/stablyai/orca)
 
 ### 🥉 #3 [baarai/artex](https://git.zoyku.com/zh/repo/baarai/artex)
@@ -193,38 +193,38 @@
   </picture>
 </a>
 
-- **主要语言**: `Go` · **总星标**: `34.8k (34,791 Stars)` · **近期增长**: `+33.1k stars`
+- **主要语言**: `Go` · **总星标**: `34.9k (34,928 Stars)` · **近期增长**: `+33.1k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/baarai/artex) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=baarai%2Fartex) · [💻 GitHub 源码](https://github.com/baarai/artex)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 月度绝对增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #4 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.0k | `+29.9k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
-| #5 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.5k | `+28.1k` | Craft Anything: understand how any software works, and craft your own. |
-| #6 | [**ccch1mneyyy/dsh-go**](https://git.zoyku.com/zh/repo/ccch1mneyyy/dsh-go) | `Dart` | ⭐ 40.8k | `+24.9k` | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| #7 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.8k | `+24.4k` | Skills for Real Engineers. Straight from my .agents directory. |
-| #8 | [**anefzaoui/misterdownloadmanager**](https://git.zoyku.com/zh/repo/anefzaoui/misterdownloadmanager) | `Rust` | ⭐ 22.4k | `+21.3k` | misterdownloadmanager: The ultimate open-source, clean-room download manage |
-| #9 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.2k | `+20.4k` | Makes your AI agent think like the laziest senior dev in the room. The best |
-| #10 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.6k | `+19.9k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
-| #11 | [**meta/astryx**](https://git.zoyku.com/zh/repo/meta/astryx) | `TypeScript` | ⭐ 35.5k | `+19.4k` | An open source design system that's fully customizable and agent ready |
-| #12 | [**sherlock-project/sherlock**](https://git.zoyku.com/zh/repo/sherlock-project/sherlock) | `Python` | ⭐ 122.0k | `+19.1k` | Hunt down social media accounts by username across social networks |
-| #13 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.3k | `+18.6k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
-| #14 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.5k | `+16.5k` | Open-source AI video editor: edit your own footage, or create and remake an |
-| #15 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.3k | `+15.9k` | DeepSeek Harness: Everything is a Plugin. |
-| #16 | [**heydamir/unslop**](https://git.zoyku.com/zh/repo/heydamir/unslop) | `JavaScript` | ⭐ 27.7k | `+15.9k` | A Claude skill that turns vibecoded, AI-looking UI into a designed interfac |
-| #17 | [**sindresorhus/awesome**](https://git.zoyku.com/zh/repo/sindresorhus/awesome) | `Other` | ⭐ 549.5k | `+15.8k` | Awesome lists about all kinds of interesting topics [NOTE: Pull requests ar |
-| #18 | [**niko1221/strata**](https://git.zoyku.com/zh/repo/niko1221/strata) | `C++` | ⭐ 57.6k | `+15.7k` | Big AI models on any consumer hardware: one-click install for Windows / Lin |
-| #19 | [**libracoder/kiri**](https://git.zoyku.com/zh/repo/libracoder/kiri) | `Rust` | ⭐ 16.8k | `+15.6k` | Small, fast containers on macOS, Windows and Linux, plus free public links  |
-| #20 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.3k | `+15.3k` | The #1 agentic social search engine. AI agent skill that researches any top |
-| #21 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.1k | `+15.2k` | Agent skills that give coding agents taste: art direction, reference images |
-| #22 | [**cathrynlavery/diagram-design**](https://git.zoyku.com/zh/repo/cathrynlavery/diagram-design) | `HTML` | ⭐ 80.7k | `+14.9k` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fa |
-| #23 | [**yetone/magpie**](https://git.zoyku.com/zh/repo/yetone/magpie) | `Go` | ⭐ 46.9k | `+14.7k` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Ki |
-| #24 | [**tashfeenahmed/freellmapi**](https://git.zoyku.com/zh/repo/tashfeenahmed/freellmapi) | `TypeScript` | ⭐ 63.6k | `+14.4k` | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endp |
-| #25 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.1k | `+14.3k` | An AI skill that provides design intelligence for building professional UI/ |
-| #26 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.6k | `+14.2k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
-| #27 | [**hkuds/cli-anything**](https://git.zoyku.com/zh/repo/hkuds/cli-anything) | `Python` | ⭐ 72.0k | `+13.5k` | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cliany |
-| #28 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.1k | `+13.4k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
-| #29 | [**milind-soni/openmausbot**](https://git.zoyku.com/zh/repo/milind-soni/openmausbot) | `TypeScript` | ⭐ 31.4k | `+13.4k` | Open-source Grok Bot alternative with a virtual machine that bots can use |
-| #30 | [**blader/humanizer**](https://git.zoyku.com/zh/repo/blader/humanizer) | `Python` | ⭐ 78.4k | `+12.0k` | Agent skill that removes signs of AI-generated writing from text |
+| #4 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.1k | `+28.8k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
+| #5 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.6k | `+26.4k` | Craft Anything: understand how any software works, and craft your own. |
+| #6 | [**ccch1mneyyy/dsh-go**](https://git.zoyku.com/zh/repo/ccch1mneyyy/dsh-go) | `Dart` | ⭐ 40.9k | `+23.4k` | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| #7 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.9k | `+23.4k` | Skills for Real Engineers. Straight from my .agents directory. |
+| #8 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.3k | `+19.8k` | Makes your AI agent think like the laziest senior dev in the room. The best |
+| #9 | [**anefzaoui/misterdownloadmanager**](https://git.zoyku.com/zh/repo/anefzaoui/misterdownloadmanager) | `Rust` | ⭐ 22.5k | `+19.6k` | misterdownloadmanager: The ultimate open-source, clean-room download manage |
+| #10 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.7k | `+18.8k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
+| #11 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.4k | `+18.3k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
+| #12 | [**meta/astryx**](https://git.zoyku.com/zh/repo/meta/astryx) | `TypeScript` | ⭐ 35.6k | `+16.2k` | An open source design system that's fully customizable and agent ready |
+| #13 | [**janestreet/agent_skills**](https://git.zoyku.com/zh/repo/janestreet/agent_skills) | `Other` | ⭐ 17.8k | `+16.1k` | Agent skills |
+| #14 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.6k | `+16.0k` | Open-source AI video editor: edit your own footage, or create and remake an |
+| #15 | [**sindresorhus/awesome**](https://git.zoyku.com/zh/repo/sindresorhus/awesome) | `Other` | ⭐ 549.7k | `+15.5k` | Awesome lists about all kinds of interesting topics [NOTE: Pull requests ar |
+| #16 | [**libracoder/kiri**](https://git.zoyku.com/zh/repo/libracoder/kiri) | `Rust` | ⭐ 16.8k | `+15.4k` | Small, fast containers on macOS, Windows and Linux, plus free public links  |
+| #17 | [**niko1221/strata**](https://git.zoyku.com/zh/repo/niko1221/strata) | `C++` | ⭐ 57.8k | `+15.4k` | Big AI models on any consumer hardware: one-click install for Windows / Lin |
+| #18 | [**sherlock-project/sherlock**](https://git.zoyku.com/zh/repo/sherlock-project/sherlock) | `Python` | ⭐ 122.0k | `+15.4k` | Hunt down social media accounts by username across social networks |
+| #19 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.4k | `+15.3k` | The #1 agentic social search engine. AI agent skill that researches any top |
+| #20 | [**heydamir/unslop**](https://git.zoyku.com/zh/repo/heydamir/unslop) | `JavaScript` | ⭐ 27.8k | `+15.2k` | A Claude skill that turns vibecoded, AI-looking UI into a designed interfac |
+| #21 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.4k | `+15.1k` | DeepSeek Harness: Everything is a Plugin. |
+| #22 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.2k | `+14.8k` | Agent skills that give coding agents taste: art direction, reference images |
+| #23 | [**cathrynlavery/diagram-design**](https://git.zoyku.com/zh/repo/cathrynlavery/diagram-design) | `HTML` | ⭐ 80.8k | `+14.8k` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fa |
+| #24 | [**tashfeenahmed/freellmapi**](https://git.zoyku.com/zh/repo/tashfeenahmed/freellmapi) | `TypeScript` | ⭐ 63.7k | `+14.0k` | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endp |
+| #25 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.2k | `+13.9k` | An AI skill that provides design intelligence for building professional UI/ |
+| #26 | [**yetone/magpie**](https://git.zoyku.com/zh/repo/yetone/magpie) | `Go` | ⭐ 47.0k | `+13.9k` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Ki |
+| #27 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.7k | `+13.8k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
+| #28 | [**hkuds/cli-anything**](https://git.zoyku.com/zh/repo/hkuds/cli-anything) | `Python` | ⭐ 72.0k | `+13.5k` | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cliany |
+| #29 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.2k | `+13.1k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
+| #30 | [**milind-soni/openmausbot**](https://git.zoyku.com/zh/repo/milind-soni/openmausbot) | `TypeScript` | ⭐ 31.4k | `+11.9k` | Open-source Grok Bot alternative with a virtual machine that bots can use |
 
 ---
 
@@ -241,7 +241,7 @@
   </picture>
 </a>
 
-- **主要语言**: `Markdown` · **总星标**: `568.1k (568,149 Stars)` · **近期增长**: `+1.4k stars`
+- **主要语言**: `Markdown` · **总星标**: `568.2k (568,175 Stars)` · **近期增长**: `+1.1k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/codecrafters-io/build-your-own-x) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=codecrafters-io%2Fbuild-your-own-x) · [💻 GitHub 源码](https://github.com/codecrafters-io/build-your-own-x)
 
 ### 🥈 #2 [sindresorhus/awesome](https://git.zoyku.com/zh/repo/sindresorhus/awesome)
@@ -254,7 +254,7 @@
   </picture>
 </a>
 
-- **主要语言**: `Other` · **总星标**: `549.5k (549,542 Stars)` · **近期增长**: `+3.6k stars`
+- **主要语言**: `Other` · **总星标**: `549.7k (549,655 Stars)` · **近期增长**: `+3.2k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/sindresorhus/awesome) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=sindresorhus%2Fawesome) · [💻 GitHub 源码](https://github.com/sindresorhus/awesome)
 
 ### 🥉 #3 [public-apis/public-apis](https://git.zoyku.com/zh/repo/public-apis/public-apis)
@@ -267,7 +267,7 @@
   </picture>
 </a>
 
-- **主要语言**: `Python` · **总星标**: `503.7k (503,724 Stars)` · **近期增长**: `+1.3k stars`
+- **主要语言**: `Python` · **总星标**: `503.8k (503,775 Stars)` · **近期增长**: `+1.1k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/public-apis/public-apis) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=public-apis%2Fpublic-apis) · [💻 GitHub 源码](https://github.com/public-apis/public-apis)
 
 ### ⭐ #4 [morluto/rea](https://git.zoyku.com/zh/repo/morluto/rea)
@@ -280,7 +280,7 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `493.6k (493,561 Stars)` · **近期增长**: `+7.6k stars`
+- **主要语言**: `TypeScript` · **总星标**: `493.7k (493,749 Stars)` · **近期增长**: `+6.6k stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/morluto/rea) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=morluto%2Frea) · [💻 GitHub 源码](https://github.com/morluto/rea)
 
 ### ⭐ #5 [freecodecamp/freecodecamp](https://git.zoyku.com/zh/repo/freecodecamp/freecodecamp)
@@ -293,137 +293,150 @@
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `460.1k (460,071 Stars)` · **近期增长**: `+249 stars`
+- **主要语言**: `TypeScript` · **总星标**: `460.1k (460,088 Stars)` · **近期增长**: `+218 stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/freecodecamp/freecodecamp) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=freecodecamp%2Ffreecodecamp) · [💻 GitHub 源码](https://github.com/freecodecamp/freecodecamp)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 7天微调 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #6 | [**ebookfoundation/free-programming-books**](https://git.zoyku.com/zh/repo/ebookfoundation/free-programming-books) | `Python` | ⭐ 403.5k | `+566` | :books: Freely available programming books |
-| #7 | [**openclaw/openclaw**](https://git.zoyku.com/zh/repo/openclaw/openclaw) | `TypeScript` | ⭐ 395.9k | `+340` | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| #8 | [**donnemartin/system-design-primer**](https://git.zoyku.com/zh/repo/donnemartin/system-design-primer) | `Python` | ⭐ 379.8k | `+-197` | Learn how to design large-scale systems. Prep for the system design intervi |
-| #9 | [**nilbuild/developer-roadmap**](https://git.zoyku.com/zh/repo/nilbuild/developer-roadmap) | `TypeScript` | ⭐ 373.6k | `+395` | Interactive roadmaps, guides and other educational content to help develope |
-| #10 | [**jwasham/coding-interview-university**](https://git.zoyku.com/zh/repo/jwasham/coding-interview-university) | `Other` | ⭐ 365.5k | `+259` | A complete computer science study plan to become a software engineer. |
-| #11 | [**awesome-selfhosted/awesome-selfhosted**](https://git.zoyku.com/zh/repo/awesome-selfhosted/awesome-selfhosted) | `Other` | ⭐ 344.4k | `+2.1k` | A list of Free Software network services and web applications which can be  |
-| #12 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.8k | `+5.7k` | Skills for Real Engineers. Straight from my .agents directory. |
-| #13 | [**vinta/awesome-python**](https://git.zoyku.com/zh/repo/vinta/awesome-python) | `Python` | ⭐ 338.8k | `+451` | The definitive list that answers "I want to do X in Python, which tool shou |
-| #14 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.3k | `+2.6k` | DeepSeek Harness: Everything is a Plugin. |
-| #15 | [**practical-tutorials/project-based-learning**](https://git.zoyku.com/zh/repo/practical-tutorials/project-based-learning) | `Python` | ⭐ 291.2k | `+396` | Curated list of project-based tutorials |
-| #16 | [**996icu/996.icu**](https://git.zoyku.com/zh/repo/996icu/996.icu) | `Other` | ⭐ 277.2k | `+-24` | Repo for counting stars and contributing. Press F to pay respect to gloriou |
-| #17 | [**nousresearch/hermes-agent**](https://git.zoyku.com/zh/repo/nousresearch/hermes-agent) | `Python` | ⭐ 269.3k | `+1.8k` | The agent that grows with you |
-| #18 | [**trimstray/the-book-of-secret-knowledge**](https://git.zoyku.com/zh/repo/trimstray/the-book-of-secret-knowledge) | `Other` | ⭐ 264.6k | `+1.7k` | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-li |
-| #19 | [**torvalds/linux**](https://git.zoyku.com/zh/repo/torvalds/linux) | `C` | ⭐ 257.8k | `+330` | Linux kernel source tree |
-| #20 | [**react/react**](https://git.zoyku.com/zh/repo/react/react) | `JavaScript` | ⭐ 252.5k | `+-487` | The library for web and native user interfaces. |
-| #21 | [**anomalyco/opencode**](https://git.zoyku.com/zh/repo/anomalyco/opencode) | `TypeScript` | ⭐ 231.8k | `+1.4k` | The open source coding agent. |
-| #22 | [**thealgorithms/python**](https://git.zoyku.com/zh/repo/thealgorithms/python) | `Python` | ⭐ 226.7k | `+121` | All Algorithms implemented in Python |
-| #23 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.3k | `+3.9k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
-| #24 | [**yt-dlp/yt-dlp**](https://git.zoyku.com/zh/repo/yt-dlp/yt-dlp) | `Python` | ⭐ 213.9k | `+1.8k` | A feature-rich command-line audio/video downloader |
-| #25 | [**n8n-io/n8n**](https://git.zoyku.com/zh/repo/n8n-io/n8n) | `TypeScript` | ⭐ 213.5k | `+761` | Fair-code workflow automation platform with native AI capabilities. Combine |
-| #26 | [**ossu/computer-science**](https://git.zoyku.com/zh/repo/ossu/computer-science) | `HTML` | ⭐ 212.4k | `+660` | Path to a free self-taught education in Computer Science! |
-| #27 | [**vuejs/vue**](https://git.zoyku.com/zh/repo/vuejs/vue) | `TypeScript` | ⭐ 211.9k | `+-647` | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core |
-| #28 | [**digitalplatdev/freedomain**](https://git.zoyku.com/zh/repo/digitalplatdev/freedomain) | `Markdown` | ⭐ 210.5k | `+713` | Free domain registration and practical DNS learning resources for everyone. |
-| #29 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.2k | `+4.3k` | Makes your AI agent think like the laziest senior dev in the room. The best |
-| #30 | [**massgravel/microsoft-activation-scripts**](https://git.zoyku.com/zh/repo/massgravel/microsoft-activation-scripts) | `Batchfile` | ⭐ 202.5k | `+838` | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, an |
-| #31 | [**tensorflow/tensorflow**](https://git.zoyku.com/zh/repo/tensorflow/tensorflow) | `C++` | ⭐ 201.5k | `+-474` | An Open Source Machine Learning Framework for Everyone |
-| #32 | [**microsoft/markitdown**](https://git.zoyku.com/zh/repo/microsoft/markitdown) | `Python` | ⭐ 200.4k | `+1.1k` | Python tool for converting files and office documents to Markdown. |
-| #33 | [**avelino/awesome-go**](https://git.zoyku.com/zh/repo/avelino/awesome-go) | `Go` | ⭐ 198.4k | `+1.4k` | A curated list of awesome Go frameworks, libraries and software |
-| #34 | [**trekhleb/javascript-algorithms**](https://git.zoyku.com/zh/repo/trekhleb/javascript-algorithms) | `JavaScript` | ⭐ 196.8k | `+-6` | Algorithms and data structures implemented in JavaScript with explanations  |
-| #35 | [**microsoft/vscode**](https://git.zoyku.com/zh/repo/microsoft/vscode) | `TypeScript` | ⭐ 195.8k | `+-161` | Visual Studio Code |
-| #36 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-56` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
-| #37 | [**521xueweihan/hellogithub**](https://git.zoyku.com/zh/repo/521xueweihan/hellogithub) | `Python` | ⭐ 193.9k | `+1.5k` | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source |
-| #38 | [**ohmyzsh/ohmyzsh**](https://git.zoyku.com/zh/repo/ohmyzsh/ohmyzsh) | `Shell` | ⭐ 191.2k | `+214` | A delightful, community-driven framework for managing your zsh configuratio |
-| #39 | [**ollama/ollama**](https://git.zoyku.com/zh/repo/ollama/ollama) | `Go` | ⭐ 189.6k | `+873` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwe |
-| #40 | [**significant-gravitas/autogpt**](https://git.zoyku.com/zh/repo/significant-gravitas/autogpt) | `Python` | ⭐ 188.4k | `+122` | AutoGPT gives you a team of AI experts for research, content, sales, and op |
-| #41 | [**jackfrued/python-100-days**](https://git.zoyku.com/zh/repo/jackfrued/python-100-days) | `Jupyter Notebook` | ⭐ 188.2k | `+80` | Python - 100天从新手到大师 |
-| #42 | [**cyc2018/cs-notes**](https://git.zoyku.com/zh/repo/cyc2018/cs-notes) | `JavaScript` | ⭐ 186.7k | `+54` | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 |
-| #43 | [**getify/you-dont-know-js**](https://git.zoyku.com/zh/repo/getify/you-dont-know-js) | `Other` | ⭐ 184.9k | `+-4` | A book series (2 published editions) on the JS language. |
-| #44 | [**flutter/flutter**](https://git.zoyku.com/zh/repo/flutter/flutter) | `Dart` | ⭐ 181.7k | `+171` | Flutter makes it easy and fast to build beautiful apps for mobile and beyon |
-| #45 | [**f/prompts.chat**](https://git.zoyku.com/zh/repo/f/prompts.chat) | `MDX` | ⭐ 179.5k | `+513` | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from t |
-| #46 | [**github/gitignore**](https://git.zoyku.com/zh/repo/github/gitignore) | `Other` | ⭐ 176.7k | `+226` | A collection of useful .gitignore templates |
+| #6 | [**ebookfoundation/free-programming-books**](https://git.zoyku.com/zh/repo/ebookfoundation/free-programming-books) | `Python` | ⭐ 403.5k | `+440` | :books: Freely available programming books |
+| #7 | [**openclaw/openclaw**](https://git.zoyku.com/zh/repo/openclaw/openclaw) | `TypeScript` | ⭐ 395.9k | `+299` | The AI that really does things. Any OS. Any Platform. The lobster way. |
+| #8 | [**donnemartin/system-design-primer**](https://git.zoyku.com/zh/repo/donnemartin/system-design-primer) | `Python` | ⭐ 379.8k | `+-323` | Learn how to design large-scale systems. Prep for the system design intervi |
+| #9 | [**nilbuild/developer-roadmap**](https://git.zoyku.com/zh/repo/nilbuild/developer-roadmap) | `TypeScript` | ⭐ 373.6k | `+348` | Interactive roadmaps, guides and other educational content to help develope |
+| #10 | [**jwasham/coding-interview-university**](https://git.zoyku.com/zh/repo/jwasham/coding-interview-university) | `Other` | ⭐ 365.6k | `+214` | A complete computer science study plan to become a software engineer. |
+| #11 | [**awesome-selfhosted/awesome-selfhosted**](https://git.zoyku.com/zh/repo/awesome-selfhosted/awesome-selfhosted) | `Other` | ⭐ 344.5k | `+1.9k` | A list of Free Software network services and web applications which can be  |
+| #12 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.9k | `+5.1k` | Skills for Real Engineers. Straight from my .agents directory. |
+| #13 | [**vinta/awesome-python**](https://git.zoyku.com/zh/repo/vinta/awesome-python) | `Python` | ⭐ 338.9k | `+293` | The definitive list that answers "I want to do X in Python, which tool shou |
+| #14 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.4k | `+2.2k` | DeepSeek Harness: Everything is a Plugin. |
+| #15 | [**practical-tutorials/project-based-learning**](https://git.zoyku.com/zh/repo/practical-tutorials/project-based-learning) | `Python` | ⭐ 291.2k | `+343` | Curated list of project-based tutorials |
+| #16 | [**996icu/996.icu**](https://git.zoyku.com/zh/repo/996icu/996.icu) | `Other` | ⭐ 277.2k | `+-17` | Repo for counting stars and contributing. Press F to pay respect to gloriou |
+| #17 | [**nousresearch/hermes-agent**](https://git.zoyku.com/zh/repo/nousresearch/hermes-agent) | `Python` | ⭐ 269.4k | `+1.6k` | The agent that grows with you |
+| #18 | [**trimstray/the-book-of-secret-knowledge**](https://git.zoyku.com/zh/repo/trimstray/the-book-of-secret-knowledge) | `Other` | ⭐ 264.6k | `+1.5k` | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-li |
+| #19 | [**torvalds/linux**](https://git.zoyku.com/zh/repo/torvalds/linux) | `C` | ⭐ 257.8k | `+189` | Linux kernel source tree |
+| #20 | [**react/react**](https://git.zoyku.com/zh/repo/react/react) | `JavaScript` | ⭐ 252.5k | `+-515` | The library for web and native user interfaces. |
+| #21 | [**anomalyco/opencode**](https://git.zoyku.com/zh/repo/anomalyco/opencode) | `TypeScript` | ⭐ 231.9k | `+1.2k` | The open source coding agent. |
+| #22 | [**thealgorithms/python**](https://git.zoyku.com/zh/repo/thealgorithms/python) | `Python` | ⭐ 226.7k | `+105` | All Algorithms implemented in Python |
+| #23 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.4k | `+3.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
+| #24 | [**yt-dlp/yt-dlp**](https://git.zoyku.com/zh/repo/yt-dlp/yt-dlp) | `Python` | ⭐ 214.0k | `+1.6k` | A feature-rich command-line audio/video downloader |
+| #25 | [**n8n-io/n8n**](https://git.zoyku.com/zh/repo/n8n-io/n8n) | `TypeScript` | ⭐ 213.6k | `+681` | Fair-code workflow automation platform with native AI capabilities. Combine |
+| #26 | [**ossu/computer-science**](https://git.zoyku.com/zh/repo/ossu/computer-science) | `HTML` | ⭐ 212.4k | `+564` | Path to a free self-taught education in Computer Science! |
+| #27 | [**vuejs/vue**](https://git.zoyku.com/zh/repo/vuejs/vue) | `TypeScript` | ⭐ 211.9k | `+-644` | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core |
+| #28 | [**digitalplatdev/freedomain**](https://git.zoyku.com/zh/repo/digitalplatdev/freedomain) | `Markdown` | ⭐ 210.5k | `+647` | Free domain registration and practical DNS learning resources for everyone. |
+| #29 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.3k | `+3.7k` | Makes your AI agent think like the laziest senior dev in the room. The best |
+| #30 | [**massgravel/microsoft-activation-scripts**](https://git.zoyku.com/zh/repo/massgravel/microsoft-activation-scripts) | `Batchfile` | ⭐ 202.6k | `+734` | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, an |
+| #31 | [**tensorflow/tensorflow**](https://git.zoyku.com/zh/repo/tensorflow/tensorflow) | `C++` | ⭐ 201.5k | `+-518` | An Open Source Machine Learning Framework for Everyone |
+| #32 | [**microsoft/markitdown**](https://git.zoyku.com/zh/repo/microsoft/markitdown) | `Python` | ⭐ 200.5k | `+977` | Python tool for converting files and office documents to Markdown. |
+| #33 | [**avelino/awesome-go**](https://git.zoyku.com/zh/repo/avelino/awesome-go) | `Go` | ⭐ 198.5k | `+1.3k` | A curated list of awesome Go frameworks, libraries and software |
+| #34 | [**trekhleb/javascript-algorithms**](https://git.zoyku.com/zh/repo/trekhleb/javascript-algorithms) | `JavaScript` | ⭐ 196.8k | `+-5` | Algorithms and data structures implemented in JavaScript with explanations  |
+| #35 | [**microsoft/vscode**](https://git.zoyku.com/zh/repo/microsoft/vscode) | `TypeScript` | ⭐ 195.8k | `+-240` | Visual Studio Code |
+| #36 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-44` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
+| #37 | [**521xueweihan/hellogithub**](https://git.zoyku.com/zh/repo/521xueweihan/hellogithub) | `Python` | ⭐ 193.9k | `+1.3k` | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source |
+| #38 | [**ohmyzsh/ohmyzsh**](https://git.zoyku.com/zh/repo/ohmyzsh/ohmyzsh) | `Shell` | ⭐ 191.2k | `+149` | A delightful, community-driven framework for managing your zsh configuratio |
+| #39 | [**ollama/ollama**](https://git.zoyku.com/zh/repo/ollama/ollama) | `Go` | ⭐ 189.7k | `+778` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwe |
+| #40 | [**significant-gravitas/autogpt**](https://git.zoyku.com/zh/repo/significant-gravitas/autogpt) | `Python` | ⭐ 188.4k | `+124` | AutoGPT gives you a team of AI experts for research, content, sales, and op |
+| #41 | [**jackfrued/python-100-days**](https://git.zoyku.com/zh/repo/jackfrued/python-100-days) | `Jupyter Notebook` | ⭐ 188.2k | `+73` | Python - 100天从新手到大师 |
+| #42 | [**cyc2018/cs-notes**](https://git.zoyku.com/zh/repo/cyc2018/cs-notes) | `JavaScript` | ⭐ 186.7k | `+49` | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 |
+| #43 | [**getify/you-dont-know-js**](https://git.zoyku.com/zh/repo/getify/you-dont-know-js) | `Other` | ⭐ 184.9k | `+-3` | A book series (2 published editions) on the JS language. |
+| #44 | [**flutter/flutter**](https://git.zoyku.com/zh/repo/flutter/flutter) | `Dart` | ⭐ 181.7k | `+136` | Flutter makes it easy and fast to build beautiful apps for mobile and beyon |
+| #45 | [**f/prompts.chat**](https://git.zoyku.com/zh/repo/f/prompts.chat) | `MDX` | ⭐ 179.6k | `+440` | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from t |
+| #46 | [**github/gitignore**](https://git.zoyku.com/zh/repo/github/gitignore) | `Other` | ⭐ 176.7k | `+222` | A collection of useful .gitignore templates |
 | #47 | [**twbs/bootstrap**](https://git.zoyku.com/zh/repo/twbs/bootstrap) | `JavaScript` | ⭐ 175.2k | `+38` | The most popular HTML, CSS, and JavaScript framework for developing respons |
-| #48 | [**msitarzewski/agency-agents**](https://git.zoyku.com/zh/repo/msitarzewski/agency-agents) | `Shell` | ⭐ 173.7k | `+1.1k` | A complete AI agency at your fingertips - From frontend wizards to Reddit c |
-| #49 | [**huggingface/transformers**](https://git.zoyku.com/zh/repo/huggingface/transformers) | `Python` | ⭐ 169.8k | `+268` | Transformers: the model-definition framework for state-of-the-art machine l |
-| #50 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.2k | `+17.0k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
+| #48 | [**msitarzewski/agency-agents**](https://git.zoyku.com/zh/repo/msitarzewski/agency-agents) | `Shell` | ⭐ 173.7k | `+967` | A complete AI agency at your fingertips - From frontend wizards to Reddit c |
+| #49 | [**huggingface/transformers**](https://git.zoyku.com/zh/repo/huggingface/transformers) | `Python` | ⭐ 169.8k | `+228` | Transformers: the model-definition framework for state-of-the-art machine l |
+| #50 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.7k | `+15.3k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
 
 ---
 
 ## 🔥 今日点火爆款 Top 30 (Daily Trending)
 > 实时追踪 24 小时内全球开发者关注度最高、Star 点火最迅猛的项目：
 
-### 🥇 #1 [n8n-io/nod](https://git.zoyku.com/zh/repo/n8n-io/nod)
-> Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+### 🥇 #1 [minglink/dsh-jailbreak-workflow](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow)
+> 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.
 
-<a href="https://git.zoyku.com/zh/repo/n8n-io/nod" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/n8n-io/nod?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - n8n-io/nod" src="https://git.zoyku.com/api/badge/card/n8n-io/nod?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/minglink/dsh-jailbreak-workflow?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - minglink/dsh-jailbreak-workflow" src="https://git.zoyku.com/api/badge/card/minglink/dsh-jailbreak-workflow?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `7.2k (7,191 Stars)` · **近期增长**: `+1.3k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/n8n-io/nod) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=n8n-io%2Fnod) · [💻 GitHub 源码](https://github.com/n8n-io/nod)
+- **主要语言**: `TypeScript` · **总星标**: `2.5k (2,482 Stars)` · **近期增长**: `+1.1k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=minglink%2Fdsh-jailbreak-workflow) · [💻 GitHub 源码](https://github.com/minglink/dsh-jailbreak-workflow)
 
-### 🥈 #2 [0kzh/glisse](https://git.zoyku.com/zh/repo/0kzh/glisse)
-> iOS 26 Liquid Glass for the web
+### 🥈 #2 [beautifulrem/tdl-next](https://git.zoyku.com/zh/repo/beautifulrem/tdl-next)
+> A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
 
-<a href="https://git.zoyku.com/zh/repo/0kzh/glisse" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/beautifulrem/tdl-next" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/0kzh/glisse?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - 0kzh/glisse" src="https://git.zoyku.com/api/badge/card/0kzh/glisse?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/beautifulrem/tdl-next?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - beautifulrem/tdl-next" src="https://git.zoyku.com/api/badge/card/beautifulrem/tdl-next?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `TypeScript` · **总星标**: `2.4k (2,402 Stars)` · **近期增长**: `+1.2k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/0kzh/glisse) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=0kzh%2Fglisse) · [💻 GitHub 源码](https://github.com/0kzh/glisse)
+- **主要语言**: `Rust` · **总星标**: `2.9k (2,850 Stars)` · **近期增长**: `+1.1k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/beautifulrem/tdl-next) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=beautifulrem%2Ftdl-next) · [💻 GitHub 源码](https://github.com/beautifulrem/tdl-next)
 
-### 🥉 #3 [flectar/mail](https://git.zoyku.com/zh/repo/flectar/mail)
-> Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+### 🥉 #3 [mjmirza/app-store-compliance](https://git.zoyku.com/zh/repo/mjmirza/app-store-compliance)
+> Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 
-<a href="https://git.zoyku.com/zh/repo/flectar/mail" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/mjmirza/app-store-compliance" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/flectar/mail?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - flectar/mail" src="https://git.zoyku.com/api/badge/card/flectar/mail?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/mjmirza/app-store-compliance?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - mjmirza/app-store-compliance" src="https://git.zoyku.com/api/badge/card/mjmirza/app-store-compliance?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `Rust` · **总星标**: `3.3k (3,314 Stars)` · **近期增长**: `+1.2k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/flectar/mail) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=flectar%2Fmail) · [💻 GitHub 源码](https://github.com/flectar/mail)
+- **主要语言**: `Shell` · **总星标**: `11.6k (11,569 Stars)` · **近期增长**: `+1.0k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/mjmirza/app-store-compliance) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=mjmirza%2Fapp-store-compliance) · [💻 GitHub 源码](https://github.com/mjmirza/app-store-compliance)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 24h动量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #4 | [**open-web-security/open-suite**](https://git.zoyku.com/zh/repo/open-web-security/open-suite) | `Java` | ⭐ 2.4k | `+1.2k` | Free and open-source web security testing suite: intercepting proxy, Repeat |
-| #5 | [**minglink/dsh-jailbreak-workflow**](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | `TypeScript` | ⭐ 2.5k | `+1.1k` | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude  |
-| #6 | [**kaomei/stickman-video-director**](https://git.zoyku.com/zh/repo/kaomei/stickman-video-director) | `JavaScript` | ⭐ 10.6k | `+1.1k` | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated s |
-| #7 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+1.1k` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
-| #8 | [**beenuar/aisoc**](https://git.zoyku.com/zh/repo/beenuar/aisoc) | `Python` | ⭐ 9.8k | `+1.1k` | Open-source AI Security Operations Center: alert fusion, LLM-agent triage,  |
-| #9 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.7k | `+1.0k` | — |
-| #10 | [**ryze-ai-adgent/open-seo-mcp-claude-skills**](https://git.zoyku.com/zh/repo/ryze-ai-adgent/open-seo-mcp-claude-skills) | `Shell` | ⭐ 11.8k | `+1.0k` | Claude skills for SEO audits, keyword research, rank tracking, and AI refer |
-| #11 | [**jakeschincariol/day-trader-skill**](https://git.zoyku.com/zh/repo/jakeschincariol/day-trader-skill) | `Python` | ⭐ 11.4k | `+1.0k` | 11 Claude skills for day trading: scan thousands of charts, track breaking  |
-| #12 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+977` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
-| #13 | [**lee-xeo/claude-cage**](https://git.zoyku.com/zh/repo/lee-xeo/claude-cage) | `Go` | ⭐ 10.8k | `+976` | Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。 |
-| #14 | [**mengto/skills**](https://git.zoyku.com/zh/repo/mengto/skills) | `HTML` | ⭐ 9.8k | `+961` | Agent skills for designers and builders using Codex, Claude, Cursor, and ot |
-| #15 | [**gopeedlab/gopeed**](https://git.zoyku.com/zh/repo/gopeedlab/gopeed) | `Go` | ⭐ 29.3k | `+943` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FT |
-| #16 | [**routinemiku/apkstart**](https://git.zoyku.com/zh/repo/routinemiku/apkstart) | `JavaScript` | ⭐ 11.8k | `+879` | Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 |
-| #17 | [**mdiri-ai/soduwork**](https://git.zoyku.com/zh/repo/mdiri-ai/soduwork) | `JavaScript` | ⭐ 10.3k | `+850` | The AI-native engine for teams and their agents. Multi-harness, multi-agent |
-| #18 | [**digitalinnovationone/potencializando-estudos-carreira-com-ia**](https://git.zoyku.com/zh/repo/digitalinnovationone/potencializando-estudos-carreira-com-ia) | `Other` | ⭐ 10.2k | `+822` | Curso "Potencializando Seus Estudos e Carreira com IA: De Chatbots a Agente |
-| #19 | [**larashero3-dotcom/lieflat-less-ai-tone**](https://git.zoyku.com/zh/repo/larashero3-dotcom/lieflat-less-ai-tone) | `Python` | ⭐ 10.3k | `+816` | 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-m |
-| #20 | [**librespark/libretv**](https://git.zoyku.com/zh/repo/librespark/libretv) | `TypeScript` | ⭐ 27.4k | `+805` | 一分钟搭建影视站，支持Docker等部署方式 |
-| #21 | [**anomalyco/rune**](https://git.zoyku.com/zh/repo/anomalyco/rune) | `Rust` | ⭐ 10.0k | `+801` | Rune: Native UI framework |
-| #22 | [**biolend83/tubehaus**](https://git.zoyku.com/zh/repo/biolend83/tubehaus) | `JavaScript` | ⭐ 2.9k | `+794` | A private YouTube client: self-hosted web version (one docker compose) and  |
-| #23 | [**edge0-ai/edge0**](https://git.zoyku.com/zh/repo/edge0-ai/edge0) | `C++` | ⭐ 11.8k | `+737` | Device-native foundation models: 145B on a laptop, 35B on a phone. Latent M |
-| #24 | [**jakeschincariol/replica-skill**](https://git.zoyku.com/zh/repo/jakeschincariol/replica-skill) | `Python` | ⭐ 11.8k | `+725` | Eleven free Claude skills that clone any app: reverse-engineer it, rebuild  |
-| #25 | [**ryze-ai-adgent/marketing-engineering-skills**](https://git.zoyku.com/zh/repo/ryze-ai-adgent/marketing-engineering-skills) | `Other` | ⭐ 9.3k | `+722` | Claude skills for marketing: 49 free marketing skills for Claude Code and c |
-| #26 | [**elie222/rakazo**](https://git.zoyku.com/zh/repo/elie222/rakazo) | `TypeScript` | ⭐ 11.4k | `+714` | Open-source Grok Bot alternative. Choose your own model and sandbox. |
-| #27 | [**robbietilton/editroom**](https://git.zoyku.com/zh/repo/robbietilton/editroom) | `Swift` | ⭐ 2.3k | `+690` | Fast and powerful video editing for Mac |
-| #28 | [**mmdoctor/google-pro-helper**](https://git.zoyku.com/zh/repo/mmdoctor/google-pro-helper) | `Python` | ⭐ 2.9k | `+667` | — |
-| #29 | [**nimbleway/webrouter**](https://git.zoyku.com/zh/repo/nimbleway/webrouter) | `Python` | ⭐ 1.8k | `+659` | WebRouter is an open source standard that connects your agent to the web |
-| #30 | [**anomalyco/hex**](https://git.zoyku.com/zh/repo/anomalyco/hex) | `Rust` | ⭐ 10.0k | `+658` | Local voice dictation for mac, windows and linux |
+| #4 | [**kaomei/stickman-video-director**](https://git.zoyku.com/zh/repo/kaomei/stickman-video-director) | `JavaScript` | ⭐ 10.6k | `+1.0k` | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated s |
+| #5 | [**n8n-io/nod**](https://git.zoyku.com/zh/repo/n8n-io/nod) | `TypeScript` | ⭐ 7.2k | `+1.0k` | Open source personal agent with its own computer. It chases invoices, preps |
+| #6 | [**ryze-ai-adgent/open-seo-mcp-claude-skills**](https://git.zoyku.com/zh/repo/ryze-ai-adgent/open-seo-mcp-claude-skills) | `Shell` | ⭐ 11.8k | `+979` | Claude skills for SEO audits, keyword research, rank tracking, and AI refer |
+| #7 | [**beenuar/aisoc**](https://git.zoyku.com/zh/repo/beenuar/aisoc) | `Python` | ⭐ 9.8k | `+966` | Open-source AI Security Operations Center: alert fusion, LLM-agent triage,  |
+| #8 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+891` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
+| #9 | [**mengto/skills**](https://git.zoyku.com/zh/repo/mengto/skills) | `HTML` | ⭐ 9.8k | `+882` | Agent skills for designers and builders using Codex, Claude, Cursor, and ot |
+| #10 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+867` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
+| #11 | [**minireel/hghub**](https://git.zoyku.com/zh/repo/minireel/hghub) | `Rust` | ⭐ 13.5k | `+866` | Plug-in media player |
+| #12 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.8k | `+857` | — |
+| #13 | [**gopeedlab/gopeed**](https://git.zoyku.com/zh/repo/gopeedlab/gopeed) | `Go` | ⭐ 29.4k | `+849` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FT |
+| #14 | [**0kzh/glisse**](https://git.zoyku.com/zh/repo/0kzh/glisse) | `TypeScript` | ⭐ 2.4k | `+831` | iOS 26 Liquid Glass for the web |
+| #15 | [**lee-xeo/claude-cage**](https://git.zoyku.com/zh/repo/lee-xeo/claude-cage) | `Go` | ⭐ 10.8k | `+805` | Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。 |
+| #16 | [**jakeschincariol/day-trader-skill**](https://git.zoyku.com/zh/repo/jakeschincariol/day-trader-skill) | `Python` | ⭐ 11.5k | `+800` | 11 Claude skills for day trading: scan thousands of charts, track breaking  |
+| #17 | [**lobomfz/victory-xmem**](https://git.zoyku.com/zh/repo/lobomfz/victory-xmem) | `Rust` | ⭐ 2.3k | `+796` | — |
+| #18 | [**larashero3-dotcom/lieflat-less-ai-tone**](https://git.zoyku.com/zh/repo/larashero3-dotcom/lieflat-less-ai-tone) | `Python` | ⭐ 10.3k | `+766` | 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-m |
+| #19 | [**mdiri-ai/soduwork**](https://git.zoyku.com/zh/repo/mdiri-ai/soduwork) | `JavaScript` | ⭐ 10.3k | `+752` | The AI-native engine for teams and their agents. Multi-harness, multi-agent |
+| #20 | [**digitalinnovationone/potencializando-estudos-carreira-com-ia**](https://git.zoyku.com/zh/repo/digitalinnovationone/potencializando-estudos-carreira-com-ia) | `Other` | ⭐ 10.2k | `+738` | Curso "Potencializando Seus Estudos e Carreira com IA: De Chatbots a Agente |
+| #21 | [**routinemiku/apkstart**](https://git.zoyku.com/zh/repo/routinemiku/apkstart) | `JavaScript` | ⭐ 11.8k | `+722` | Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时 |
+| #22 | [**ryze-ai-adgent/marketing-engineering-skills**](https://git.zoyku.com/zh/repo/ryze-ai-adgent/marketing-engineering-skills) | `Other` | ⭐ 9.3k | `+702` | Claude skills for marketing: 49 free marketing skills for Claude Code and c |
+| #23 | [**anomalyco/rune**](https://git.zoyku.com/zh/repo/anomalyco/rune) | `Rust` | ⭐ 10.0k | `+694` | Rune: Native UI framework |
+| #24 | [**librespark/libretv**](https://git.zoyku.com/zh/repo/librespark/libretv) | `TypeScript` | ⭐ 27.4k | `+649` | 一分钟搭建影视站，支持Docker等部署方式 |
+| #25 | [**purpledoubled/locally-uncensored**](https://git.zoyku.com/zh/repo/purpledoubled/locally-uncensored) | `TypeScript` | ⭐ 5.5k | `+648` | The all-in-one local AI studio for your desktop: chat, image and video gene |
+| #26 | [**jakeschincariol/replica-skill**](https://git.zoyku.com/zh/repo/jakeschincariol/replica-skill) | `Python` | ⭐ 11.9k | `+647` | Eleven free Claude skills that clone any app: reverse-engineer it, rebuild  |
+| #27 | [**parallelpan/hongguo-downloader**](https://git.zoyku.com/zh/repo/parallelpan/hongguo-downloader) | `Other` | ⭐ 1.7k | `+629` | 红果短剧解析工具：红果短剧 / 红果免费短剧 分享链接解析、全集批量下载与整剧打包 ZIP，粘贴链接即云端处理、按集取件，免安装网页版。另接 Reel |
+| #28 | [**nanocle/charakuru**](https://git.zoyku.com/zh/repo/nanocle/charakuru) | `Other` | ⭐ 2.6k | `+611` | — |
+| #29 | [**danielwh2/sprite-stacking**](https://git.zoyku.com/zh/repo/danielwh2/sprite-stacking) | `HTML` | ⭐ 2.0k | `+605` | Agent skill: turn four pixel art views into fake-3D sprites you can spin. W |
+| #30 | [**ferloom/wireless-device-battery-monitor**](https://git.zoyku.com/zh/repo/ferloom/wireless-device-battery-monitor) | `Rust` | ⭐ 1.7k | `+605` | BatteryHub - Rewritten in Rust |
 
 ---
 
 ## 🦄 新晋黑马推荐 Top 20 (Dark Horse Rising)
 > 处于高速成长期（基数适中、但周增长率超高的潜力项目）：
 
-### 🥇 #1 [yoslo59/trellis-studio](https://git.zoyku.com/zh/repo/yoslo59/trellis-studio)
+### 🥇 #1 [lumineresearch/lumine2](https://git.zoyku.com/zh/repo/lumineresearch/lumine2)
+> 暂无描述
+
+<a href="https://git.zoyku.com/zh/repo/lumineresearch/lumine2" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/lumineresearch/lumine2?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - lumineresearch/lumine2" src="https://git.zoyku.com/api/badge/card/lumineresearch/lumine2?theme=light&lang=zh" height="60" />
+  </picture>
+</a>
+
+- **主要语言**: `Python` · **总星标**: `1.7k (1,681 Stars)` · **近期增长**: `+1.6k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/lumineresearch/lumine2) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=lumineresearch%2Flumine2) · [💻 GitHub 源码](https://github.com/lumineresearch/lumine2)
+
+### 🥈 #2 [yoslo59/trellis-studio](https://git.zoyku.com/zh/repo/yoslo59/trellis-studio)
 > Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP.
 
 <a href="https://git.zoyku.com/zh/repo/yoslo59/trellis-studio" target="_blank" rel="noopener noreferrer">
@@ -433,54 +446,41 @@
   </picture>
 </a>
 
-- **主要语言**: `Python` · **总星标**: `390 (390 Stars)` · **近期增长**: `+214 stars`
+- **主要语言**: `Python` · **总星标**: `394 (394 Stars)` · **近期增长**: `+198 stars`
 - **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/yoslo59/trellis-studio) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=yoslo59%2Ftrellis-studio) · [💻 GitHub 源码](https://github.com/yoslo59/trellis-studio)
 
-### 🥈 #2 [nwflower/reims-go](https://git.zoyku.com/zh/repo/nwflower/reims-go)
-> Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+### 🥉 #3 [open-web-security/open-suite](https://git.zoyku.com/zh/repo/open-web-security/open-suite)
+> Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.
 
-<a href="https://git.zoyku.com/zh/repo/nwflower/reims-go" target="_blank" rel="noopener noreferrer">
+<a href="https://git.zoyku.com/zh/repo/open-web-security/open-suite" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/nwflower/reims-go?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - nwflower/reims-go" src="https://git.zoyku.com/api/badge/card/nwflower/reims-go?theme=light&lang=zh" height="60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/open-web-security/open-suite?theme=dark&lang=zh" />
+    <img alt="ZOYKU Hot Rank - open-web-security/open-suite" src="https://git.zoyku.com/api/badge/card/open-web-security/open-suite?theme=light&lang=zh" height="60" />
   </picture>
 </a>
 
-- **主要语言**: `Go` · **总星标**: `3.0k (2,993 Stars)` · **近期增长**: `+1.6k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/nwflower/reims-go) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=nwflower%2Freims-go) · [💻 GitHub 源码](https://github.com/nwflower/reims-go)
-
-### 🥉 #3 [0kzh/glisse](https://git.zoyku.com/zh/repo/0kzh/glisse)
-> iOS 26 Liquid Glass for the web
-
-<a href="https://git.zoyku.com/zh/repo/0kzh/glisse" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://git.zoyku.com/api/badge/card/0kzh/glisse?theme=dark&lang=zh" />
-    <img alt="ZOYKU Hot Rank - 0kzh/glisse" src="https://git.zoyku.com/api/badge/card/0kzh/glisse?theme=light&lang=zh" height="60" />
-  </picture>
-</a>
-
-- **主要语言**: `TypeScript` · **总星标**: `2.4k (2,402 Stars)` · **近期增长**: `+1.2k stars`
-- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/0kzh/glisse) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=0kzh%2Fglisse) · [💻 GitHub 源码](https://github.com/0kzh/glisse)
+- **主要语言**: `Java` · **总星标**: `2.4k (2,427 Stars)` · **近期增长**: `+1.2k stars`
+- **火线榜档案**: [📊 战力分析与雷达图](https://git.zoyku.com/zh/repo/open-web-security/open-suite) · [⚔️ 竞技场对决](https://git.zoyku.com/zh/compare?repos=open-web-security%2Fopen-suite) · [💻 GitHub 源码](https://github.com/open-web-security/open-suite)
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 增量动量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #4 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+1.1k` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
-| #5 | [**open-web-security/open-suite**](https://git.zoyku.com/zh/repo/open-web-security/open-suite) | `Java` | ⭐ 2.4k | `+1.2k` | Free and open-source web security testing suite: intercepting proxy, Repeat |
-| #6 | [**beautifulrem/tdl-next**](https://git.zoyku.com/zh/repo/beautifulrem/tdl-next) | `Rust` | ⭐ 2.8k | `+1.4k` | A fast, resumable Telegram downloader, uploader and exporter, written in Ru |
-| #7 | [**minglink/dsh-jailbreak-workflow**](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | `TypeScript` | ⭐ 2.5k | `+1.1k` | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude  |
-| #8 | [**jesdga95/basalt**](https://git.zoyku.com/zh/repo/jesdga95/basalt) | `C++` | ⭐ 4.5k | `+2.0k` | Local inference engine optimized for NVIDIA Blackwell |
-| #9 | [**nimbleway/webrouter**](https://git.zoyku.com/zh/repo/nimbleway/webrouter) | `Python` | ⭐ 1.8k | `+659` | WebRouter is an open source standard that connects your agent to the web |
-| #10 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.7k | `+1.0k` | — |
-| #11 | [**flectar/mail**](https://git.zoyku.com/zh/repo/flectar/mail) | `Rust` | ⭐ 3.3k | `+1.2k` | Built from the ground up for speed. Flectar Mail delivers native performanc |
-| #12 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+977` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
-| #13 | [**danielwh2/sprite-stacking**](https://git.zoyku.com/zh/repo/danielwh2/sprite-stacking) | `HTML` | ⭐ 2.0k | `+616` | Agent skill: turn four pixel art views into fake-3D sprites you can spin. W |
-| #14 | [**robbietilton/editroom**](https://git.zoyku.com/zh/repo/robbietilton/editroom) | `Swift` | ⭐ 2.3k | `+690` | Fast and powerful video editing for Mac |
-| #15 | [**ersinkoc/phonebox**](https://git.zoyku.com/zh/repo/ersinkoc/phonebox) | `JavaScript` | ⭐ 14.2k | `+4.2k` | Turn an old Android phone into a customizable desk panel and touch control  |
-| #16 | [**artemnovitckii/claude-animation-skills**](https://git.zoyku.com/zh/repo/artemnovitckii/claude-animation-skills) | `JavaScript` | ⭐ 2.3k | `+651` | Eleven Claude Code skills that make animations for reels, no footage needed |
-| #17 | [**cutetailbud/ff-ruyijs**](https://git.zoyku.com/zh/repo/cutetailbud/ff-ruyijs) | `C++` | ⭐ 1.4k | `+378` | This is a lightweight, headless browser purpose-built for AI agents (such a |
-| #18 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 12.9k | `+3.5k` | Open source inference engine that spreads models across your GPU, RAM, and  |
-| #19 | [**biolend83/tubehaus**](https://git.zoyku.com/zh/repo/biolend83/tubehaus) | `JavaScript` | ⭐ 2.9k | `+794` | A private YouTube client: self-hosted web version (one docker compose) and  |
-| #20 | [**nihildigit/piko**](https://git.zoyku.com/zh/repo/nihildigit/piko) | `Kotlin` | ⭐ 1.6k | `+443` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance PikPak c |
+| #4 | [**minglink/dsh-jailbreak-workflow**](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | `TypeScript` | ⭐ 2.5k | `+1.1k` | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude  |
+| #5 | [**jesdga95/basalt**](https://git.zoyku.com/zh/repo/jesdga95/basalt) | `C++` | ⭐ 4.6k | `+2.0k` | Local inference engine optimized for NVIDIA Blackwell |
+| #6 | [**laravel/rust**](https://git.zoyku.com/zh/repo/laravel/rust) | `TypeScript` | ⭐ 2.9k | `+1.2k` | Laravel Rust is a full-stack web framework for ambitious applications. |
+| #7 | [**beautifulrem/tdl-next**](https://git.zoyku.com/zh/repo/beautifulrem/tdl-next) | `Rust` | ⭐ 2.9k | `+1.1k` | A fast, resumable Telegram downloader, uploader and exporter, written in Ru |
+| #8 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+891` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
+| #9 | [**parallelpan/hongguo-downloader**](https://git.zoyku.com/zh/repo/parallelpan/hongguo-downloader) | `Other` | ⭐ 1.7k | `+629` | 红果短剧解析工具：红果短剧 / 红果免费短剧 分享链接解析、全集批量下载与整剧打包 ZIP，粘贴链接即云端处理、按集取件，免安装网页版。另接 Reel |
+| #10 | [**ferloom/wireless-device-battery-monitor**](https://git.zoyku.com/zh/repo/ferloom/wireless-device-battery-monitor) | `Rust` | ⭐ 1.7k | `+605` | BatteryHub - Rewritten in Rust |
+| #11 | [**lobomfz/victory-xmem**](https://git.zoyku.com/zh/repo/lobomfz/victory-xmem) | `Rust` | ⭐ 2.3k | `+796` | — |
+| #12 | [**0kzh/glisse**](https://git.zoyku.com/zh/repo/0kzh/glisse) | `TypeScript` | ⭐ 2.4k | `+831` | iOS 26 Liquid Glass for the web |
+| #13 | [**threatdefence/agentic-attack-detections**](https://git.zoyku.com/zh/repo/threatdefence/agentic-attack-detections) | `Python` | ⭐ 1.7k | `+568` | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, Pent |
+| #14 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+867` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
+| #15 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.8k | `+857` | — |
+| #16 | [**danielwh2/sprite-stacking**](https://git.zoyku.com/zh/repo/danielwh2/sprite-stacking) | `HTML` | ⭐ 2.0k | `+605` | Agent skill: turn four pixel art views into fake-3D sprites you can spin. W |
+| #17 | [**nimbleway/webrouter**](https://git.zoyku.com/zh/repo/nimbleway/webrouter) | `Python` | ⭐ 1.8k | `+514` | WebRouter is an open source standard that connects your agent to the web |
+| #18 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 13.2k | `+3.7k` | Open source inference engine that spreads models across your GPU, RAM, and  |
+| #19 | [**margelo/nitro-ui**](https://git.zoyku.com/zh/repo/margelo/nitro-ui) | `TypeScript` | ⭐ 1.8k | `+461` | Build native iOS and Android apps with React and TypeScript. |
+| #20 | [**nihildigit/piko**](https://git.zoyku.com/zh/repo/nihildigit/piko) | `Kotlin` | ⭐ 1.7k | `+430` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance PikPak c |
 
 ---
 
@@ -489,26 +489,26 @@
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 年度累积 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.6k | `+7.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
-| #2 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.8k | `+5.7k` | Skills for Real Engineers. Straight from my .agents directory. |
-| #3 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.3k | `+2.6k` | DeepSeek Harness: Everything is a Plugin. |
-| #4 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.2k | `+4.3k` | Makes your AI agent think like the laziest senior dev in the room. The best |
-| #5 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-56` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
-| #6 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.2k | `+17.0k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
-| #7 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.6k | `+2.7k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
-| #8 | [**garrytan/gstack**](https://git.zoyku.com/zh/repo/garrytan/gstack) | `TypeScript` | ⭐ 142.9k | `+-266` | Ship agent-written code you can trust: review, QA, a destructive-command gu |
-| #9 | [**voltagent/awesome-design-md**](https://git.zoyku.com/zh/repo/voltagent/awesome-design-md) | `Other` | ⭐ 137.4k | `+7.2k` | A collection of DESIGN.md files analysis by popular brand design systems. D |
-| #10 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.1k | `+3.0k` | Agent skills that give coding agents taste: art direction, reference images |
-| #11 | [**juliusbrussee/caveman**](https://git.zoyku.com/zh/repo/juliusbrussee/caveman) | `Go` | ⭐ 125.6k | `+1.4k` | why use many token when few token do trick. Skill + local proxy for coding  |
-| #12 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.6k | `+3.2k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
-| #13 | [**addyosmani/agent-skills**](https://git.zoyku.com/zh/repo/addyosmani/agent-skills) | `JavaScript` | ⭐ 123.5k | `+1.7k` | Production-grade engineering skills for AI coding agents. |
-| #14 | [**paperclipai/paperclip**](https://git.zoyku.com/zh/repo/paperclipai/paperclip) | `TypeScript` | ⭐ 120.5k | `+1.8k` | The open-source app everyone uses to manage agents at work |
-| #15 | [**panniantong/agent-reach**](https://git.zoyku.com/zh/repo/panniantong/agent-reach) | `Python` | ⭐ 118.7k | `+2.3k` | Give your AI agent eyes to see the entire internet. Read & search Twitter,  |
-| #16 | [**nexu-io/open-design**](https://git.zoyku.com/zh/repo/nexu-io/open-design) | `TypeScript` | ⭐ 111.5k | `+969` | The 1st Collaborative AI Design Agent Workspace. Local-first and open sourc |
-| #17 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+4.1k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
-| #18 | [**karpathy/autoresearch**](https://git.zoyku.com/zh/repo/karpathy/autoresearch) | `Python` | ⭐ 101.7k | `+798` | AI agents running research on single-GPU nanochat training automatically |
-| #19 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.5k | `+3.5k` | Open-source AI video editor: edit your own footage, or create and remake an |
-| #20 | [**odysseus-dev/odysseus**](https://git.zoyku.com/zh/repo/odysseus-dev/odysseus) | `Python` | ⭐ 96.2k | `+88` | Self-hosted AI workspace. |
+| #1 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.7k | `+6.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
+| #2 | [**mattpocock/skills**](https://git.zoyku.com/zh/repo/mattpocock/skills) | `Shell` | ⭐ 342.9k | `+5.1k` | Skills for Real Engineers. Straight from my .agents directory. |
+| #3 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.4k | `+2.2k` | DeepSeek Harness: Everything is a Plugin. |
+| #4 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.3k | `+3.7k` | Makes your AI agent think like the laziest senior dev in the room. The best |
+| #5 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-44` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
+| #6 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.7k | `+15.3k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
+| #7 | [**graphify-labs/graphify**](https://git.zoyku.com/zh/repo/graphify-labs/graphify) | `Python` | ⭐ 158.7k | `+2.4k` | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a qu |
+| #8 | [**garrytan/gstack**](https://git.zoyku.com/zh/repo/garrytan/gstack) | `TypeScript` | ⭐ 143.0k | `+-314` | Ship agent-written code you can trust: review, QA, a destructive-command gu |
+| #9 | [**voltagent/awesome-design-md**](https://git.zoyku.com/zh/repo/voltagent/awesome-design-md) | `Other` | ⭐ 137.6k | `+6.4k` | A collection of DESIGN.md files analysis by popular brand design systems. D |
+| #10 | [**leonxlnx/taste-skill**](https://git.zoyku.com/zh/repo/leonxlnx/taste-skill) | `JavaScript` | ⭐ 127.2k | `+2.6k` | Agent skills that give coding agents taste: art direction, reference images |
+| #11 | [**juliusbrussee/caveman**](https://git.zoyku.com/zh/repo/juliusbrussee/caveman) | `Go` | ⭐ 125.7k | `+1.2k` | why use many token when few token do trick. Skill + local proxy for coding  |
+| #12 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.7k | `+2.9k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
+| #13 | [**addyosmani/agent-skills**](https://git.zoyku.com/zh/repo/addyosmani/agent-skills) | `JavaScript` | ⭐ 123.6k | `+1.5k` | Production-grade engineering skills for AI coding agents. |
+| #14 | [**paperclipai/paperclip**](https://git.zoyku.com/zh/repo/paperclipai/paperclip) | `TypeScript` | ⭐ 120.5k | `+1.6k` | The open-source app everyone uses to manage agents at work |
+| #15 | [**panniantong/agent-reach**](https://git.zoyku.com/zh/repo/panniantong/agent-reach) | `Python` | ⭐ 118.8k | `+2.1k` | Give your AI agent eyes to see the entire internet. Read & search Twitter,  |
+| #16 | [**nexu-io/open-design**](https://git.zoyku.com/zh/repo/nexu-io/open-design) | `TypeScript` | ⭐ 111.6k | `+829` | The 1st Collaborative AI Design Agent Workspace. Local-first and open sourc |
+| #17 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+3.9k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
+| #18 | [**karpathy/autoresearch**](https://git.zoyku.com/zh/repo/karpathy/autoresearch) | `Python` | ⭐ 101.7k | `+747` | AI agents running research on single-GPU nanochat training automatically |
+| #19 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.6k | `+2.9k` | Open-source AI video editor: edit your own footage, or create and remake an |
+| #20 | [**odysseus-dev/odysseus**](https://git.zoyku.com/zh/repo/odysseus-dev/odysseus) | `Python` | ⭐ 96.2k | `+81` | Self-hosted AI workspace. |
 
 ---
 
@@ -517,26 +517,26 @@
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 历史星标 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**0kzh/glisse**](https://git.zoyku.com/zh/repo/0kzh/glisse) | `TypeScript` | ⭐ 2.4k | `+1.2k` | iOS 26 Liquid Glass for the web |
-| #2 | [**flectar/mail**](https://git.zoyku.com/zh/repo/flectar/mail) | `Rust` | ⭐ 3.3k | `+1.2k` | Built from the ground up for speed. Flectar Mail delivers native performanc |
-| #3 | [**open-web-security/open-suite**](https://git.zoyku.com/zh/repo/open-web-security/open-suite) | `Java` | ⭐ 2.4k | `+1.2k` | Free and open-source web security testing suite: intercepting proxy, Repeat |
-| #4 | [**minglink/dsh-jailbreak-workflow**](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | `TypeScript` | ⭐ 2.5k | `+1.1k` | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude  |
-| #5 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+1.1k` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
-| #6 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.7k | `+1.0k` | — |
-| #7 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+977` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
-| #8 | [**biolend83/tubehaus**](https://git.zoyku.com/zh/repo/biolend83/tubehaus) | `JavaScript` | ⭐ 2.9k | `+794` | A private YouTube client: self-hosted web version (one docker compose) and  |
-| #9 | [**robbietilton/editroom**](https://git.zoyku.com/zh/repo/robbietilton/editroom) | `Swift` | ⭐ 2.3k | `+690` | Fast and powerful video editing for Mac |
-| #10 | [**mmdoctor/google-pro-helper**](https://git.zoyku.com/zh/repo/mmdoctor/google-pro-helper) | `Python` | ⭐ 2.9k | `+667` | — |
-| #11 | [**nimbleway/webrouter**](https://git.zoyku.com/zh/repo/nimbleway/webrouter) | `Python` | ⭐ 1.8k | `+659` | WebRouter is an open source standard that connects your agent to the web |
-| #12 | [**artemnovitckii/claude-animation-skills**](https://git.zoyku.com/zh/repo/artemnovitckii/claude-animation-skills) | `JavaScript` | ⭐ 2.3k | `+651` | Eleven Claude Code skills that make animations for reels, no footage needed |
-| #13 | [**nanocle/charakuru**](https://git.zoyku.com/zh/repo/nanocle/charakuru) | `Other` | ⭐ 2.6k | `+620` | — |
-| #14 | [**danielwh2/sprite-stacking**](https://git.zoyku.com/zh/repo/danielwh2/sprite-stacking) | `HTML` | ⭐ 2.0k | `+616` | Agent skill: turn four pixel art views into fake-3D sprites you can spin. W |
-| #15 | [**sol1560/captae**](https://git.zoyku.com/zh/repo/sol1560/captae) | `Rust` | ⭐ 2.3k | `+598` | Local media downloader and library for macOS, Windows and Linux, with a bro |
-| #16 | [**purpledoubled/locally-uncensored**](https://git.zoyku.com/zh/repo/purpledoubled/locally-uncensored) | `TypeScript` | ⭐ 5.4k | `+577` | The all-in-one local AI studio for your desktop: chat, image and video gene |
-| #17 | [**avaneesh-inamdar/stream-tube-desktop**](https://git.zoyku.com/zh/repo/avaneesh-inamdar/stream-tube-desktop) | `Rust` | ⭐ 2.6k | `+561` | Native YouTube client for Windows, Linux and Android, with SponsorBlock, De |
-| #18 | [**agenticorglab/execorchestra**](https://git.zoyku.com/zh/repo/agenticorglab/execorchestra) | `Python` | ⭐ 2.0k | `+535` | Heterogeneous Resource Routing and Orchestration |
-| #19 | [**opensetlabs/openset-llm**](https://git.zoyku.com/zh/repo/opensetlabs/openset-llm) | `Python` | ⭐ 3.6k | `+529` | Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compati |
-| #20 | [**fengyiqicoder/awesome-fable-5.2**](https://git.zoyku.com/zh/repo/fengyiqicoder/awesome-fable-5.2) | `Other` | ⭐ 2.2k | `+520` | Games, 3D worlds and web pages built with Claude Fable 5.2 that you can act |
+| #1 | [**minglink/dsh-jailbreak-workflow**](https://git.zoyku.com/zh/repo/minglink/dsh-jailbreak-workflow) | `TypeScript` | ⭐ 2.5k | `+1.1k` | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude  |
+| #2 | [**beautifulrem/tdl-next**](https://git.zoyku.com/zh/repo/beautifulrem/tdl-next) | `Rust` | ⭐ 2.9k | `+1.1k` | A fast, resumable Telegram downloader, uploader and exporter, written in Ru |
+| #3 | [**nihui/h3-ncnn-vulkan**](https://git.zoyku.com/zh/repo/nihui/h3-ncnn-vulkan) | `C++` | ⭐ 2.3k | `+891` | ncnn implementation of MiniMax-H3 for video and stereo audio generation fro |
+| #4 | [**deeix-ai/winc**](https://git.zoyku.com/zh/repo/deeix-ai/winc) | `Rust` | ⭐ 2.7k | `+867` | Winc is a desktop editor built with Rust and its own rendering engine. It s |
+| #5 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.8k | `+857` | — |
+| #6 | [**0kzh/glisse**](https://git.zoyku.com/zh/repo/0kzh/glisse) | `TypeScript` | ⭐ 2.4k | `+831` | iOS 26 Liquid Glass for the web |
+| #7 | [**lobomfz/victory-xmem**](https://git.zoyku.com/zh/repo/lobomfz/victory-xmem) | `Rust` | ⭐ 2.3k | `+796` | — |
+| #8 | [**purpledoubled/locally-uncensored**](https://git.zoyku.com/zh/repo/purpledoubled/locally-uncensored) | `TypeScript` | ⭐ 5.5k | `+648` | The all-in-one local AI studio for your desktop: chat, image and video gene |
+| #9 | [**parallelpan/hongguo-downloader**](https://git.zoyku.com/zh/repo/parallelpan/hongguo-downloader) | `Other` | ⭐ 1.7k | `+629` | 红果短剧解析工具：红果短剧 / 红果免费短剧 分享链接解析、全集批量下载与整剧打包 ZIP，粘贴链接即云端处理、按集取件，免安装网页版。另接 Reel |
+| #10 | [**nanocle/charakuru**](https://git.zoyku.com/zh/repo/nanocle/charakuru) | `Other` | ⭐ 2.6k | `+611` | — |
+| #11 | [**ferloom/wireless-device-battery-monitor**](https://git.zoyku.com/zh/repo/ferloom/wireless-device-battery-monitor) | `Rust` | ⭐ 1.7k | `+605` | BatteryHub - Rewritten in Rust |
+| #12 | [**danielwh2/sprite-stacking**](https://git.zoyku.com/zh/repo/danielwh2/sprite-stacking) | `HTML` | ⭐ 2.0k | `+605` | Agent skill: turn four pixel art views into fake-3D sprites you can spin. W |
+| #13 | [**threatdefence/agentic-attack-detections**](https://git.zoyku.com/zh/repo/threatdefence/agentic-attack-detections) | `Python` | ⭐ 1.7k | `+568` | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, Pent |
+| #14 | [**artemnovitckii/claude-animation-skills**](https://git.zoyku.com/zh/repo/artemnovitckii/claude-animation-skills) | `JavaScript` | ⭐ 2.3k | `+563` | Eleven Claude Code skills that make animations for reels, no footage needed |
+| #15 | [**robbietilton/editroom**](https://git.zoyku.com/zh/repo/robbietilton/editroom) | `Swift` | ⭐ 2.3k | `+543` | Fast and powerful video editing for Mac |
+| #16 | [**avaneesh-inamdar/stream-tube-desktop**](https://git.zoyku.com/zh/repo/avaneesh-inamdar/stream-tube-desktop) | `Rust` | ⭐ 2.6k | `+520` | Native YouTube client for Windows, Linux and Android, with SponsorBlock, De |
+| #17 | [**nimbleway/webrouter**](https://git.zoyku.com/zh/repo/nimbleway/webrouter) | `Python` | ⭐ 1.8k | `+514` | WebRouter is an open source standard that connects your agent to the web |
+| #18 | [**sol1560/captae**](https://git.zoyku.com/zh/repo/sol1560/captae) | `Rust` | ⭐ 2.3k | `+496` | Local media downloader and library for macOS, Windows and Linux, with a bro |
+| #19 | [**mmdoctor/google-pro-helper**](https://git.zoyku.com/zh/repo/mmdoctor/google-pro-helper) | `Python` | ⭐ 2.9k | `+483` | — |
+| #20 | [**biolend83/tubehaus**](https://git.zoyku.com/zh/repo/biolend83/tubehaus) | `JavaScript` | ⭐ 2.9k | `+479` | A private YouTube client: self-hosted web version (one docker compose) and  |
 
 ---
 
@@ -547,23 +547,23 @@
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | #1 | [**google/it-cert-automation-practice**](https://git.zoyku.com/zh/repo/google/it-cert-automation-practice) | `Other` | ⭐ 1.0k | `—` | google/it-cert-automation-practice open-source repository on GitHub |
 | #2 | [**jlord/patchwork**](https://git.zoyku.com/zh/repo/jlord/patchwork) | `Rich Text Format` | ⭐ 1.2k | `+0` | All the Git-it Workshop completers! |
-| #3 | [**jtleek/datasharing**](https://git.zoyku.com/zh/repo/jtleek/datasharing) | `Other` | ⭐ 6.8k | `+2` | The Leek group guide to data sharing |
-| #4 | [**theodinproject/css-exercises**](https://git.zoyku.com/zh/repo/theodinproject/css-exercises) | `HTML` | ⭐ 2.7k | `+0` | — |
+| #3 | [**jtleek/datasharing**](https://git.zoyku.com/zh/repo/jtleek/datasharing) | `Other` | ⭐ 6.8k | `+3` | The Leek group guide to data sharing |
+| #4 | [**theodinproject/css-exercises**](https://git.zoyku.com/zh/repo/theodinproject/css-exercises) | `HTML` | ⭐ 2.7k | `+-2` | — |
 | #5 | [**smartthingscommunity/smartthingspublic**](https://git.zoyku.com/zh/repo/smartthingscommunity/smartthingspublic) | `Groovy` | ⭐ 2.7k | `+0` | SmartThings open-source DeviceType Handlers and SmartApps code |
 | #6 | [**leereilly/swot**](https://git.zoyku.com/zh/repo/leereilly/swot) | `Other` | ⭐ 1.2k | `—` | leereilly/swot open-source repository on GitHub |
 | #7 | [**theodinproject/javascript-exercises**](https://git.zoyku.com/zh/repo/theodinproject/javascript-exercises) | `JavaScript` | ⭐ 1.7k | `+2` | — |
 | #8 | [**nightscout/cgm-remote-monitor**](https://git.zoyku.com/zh/repo/nightscout/cgm-remote-monitor) | `JavaScript` | ⭐ 2.9k | `+1` | nightscout web monitor |
 | #9 | [**udacity/frontend-nanodegree-resume**](https://git.zoyku.com/zh/repo/udacity/frontend-nanodegree-resume) | `Other` | ⭐ 1.2k | `—` | udacity/frontend-nanodegree-resume open-source repository on GitHub |
 | #10 | [**udacity/course-collaboration-travel-plans**](https://git.zoyku.com/zh/repo/udacity/course-collaboration-travel-plans) | `CSS` | ⭐ 1.2k | `+1` | — |
-| #11 | [**soyhenry/python-prep**](https://git.zoyku.com/zh/repo/soyhenry/python-prep) | `Jupyter Notebook` | ⭐ 1.0k | `+3` | — |
-| #12 | [**samqin123/moontv**](https://git.zoyku.com/zh/repo/samqin123/moontv) | `TypeScript` | ⭐ 2.2k | `—` | — |
-| #13 | [**octocat/spoon-knife**](https://git.zoyku.com/zh/repo/octocat/spoon-knife) | `HTML` | ⭐ 14.3k | `+20` | This repo is for demonstration purposes only. |
-| #14 | [**useinterstellar/interstellar**](https://git.zoyku.com/zh/repo/useinterstellar/interstellar) | `JavaScript` | ⭐ 2.2k | `+5` | Interstellar is a web proxy service offering blazing-fast speeds, a wide va |
+| #11 | [**soyhenry/python-prep**](https://git.zoyku.com/zh/repo/soyhenry/python-prep) | `Jupyter Notebook` | ⭐ 1.0k | `+4` | — |
+| #12 | [**samqin123/moontv**](https://git.zoyku.com/zh/repo/samqin123/moontv) | `TypeScript` | ⭐ 2.2k | `+-1` | — |
+| #13 | [**octocat/spoon-knife**](https://git.zoyku.com/zh/repo/octocat/spoon-knife) | `HTML` | ⭐ 14.3k | `+37` | This repo is for demonstration purposes only. |
+| #14 | [**useinterstellar/interstellar**](https://git.zoyku.com/zh/repo/useinterstellar/interstellar) | `JavaScript` | ⭐ 2.2k | `+2` | Interstellar is a web proxy service offering blazing-fast speeds, a wide va |
 | #15 | [**wukongdaily/dockertarbuilder**](https://git.zoyku.com/zh/repo/wukongdaily/dockertarbuilder) | `Other` | ⭐ 1.8k | `+3` | 它是一个工作流。可快速构建指定架构/平台的docker镜像 |
 | #16 | [**solana-labs/token-list**](https://git.zoyku.com/zh/repo/solana-labs/token-list) | `Other` | ⭐ 1.7k | `—` | solana-labs/token-list open-source repository on GitHub |
 | #17 | [**wakaleo/game-of-life**](https://git.zoyku.com/zh/repo/wakaleo/game-of-life) | `HTML` | ⭐ 2.1k | `+-2` | Demo application for the 'Jenkins: The Definitive Guide' book |
-| #18 | [**miro92/uyou-for-youtube**](https://git.zoyku.com/zh/repo/miro92/uyou-for-youtube) | `Other` | ⭐ 2.6k | `+-2` | Enhance Your YouTube Experience |
-| #19 | [**digitalinnovationone/dio-lab-open-source**](https://git.zoyku.com/zh/repo/digitalinnovationone/dio-lab-open-source) | `Jupyter Notebook` | ⭐ 8.7k | `+8` | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Di |
+| #18 | [**miro92/uyou-for-youtube**](https://git.zoyku.com/zh/repo/miro92/uyou-for-youtube) | `Other` | ⭐ 2.6k | `+-1` | Enhance Your YouTube Experience |
+| #19 | [**digitalinnovationone/dio-lab-open-source**](https://git.zoyku.com/zh/repo/digitalinnovationone/dio-lab-open-source) | `Jupyter Notebook` | ⭐ 8.7k | `+10` | Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Di |
 | #20 | [**FIRST-Tech-Challenge/FtcRobotController**](https://git.zoyku.com/zh/repo/first-tech-challenge/ftcrobotcontroller) | `java` | ⭐ 1.4k | `—` | FIRST-Tech-Challenge/FtcRobotController open-source repository on GitHub |
 
 ---
@@ -573,26 +573,26 @@
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | Fork总数 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**jtleek/datasharing**](https://git.zoyku.com/zh/repo/jtleek/datasharing) | `Other` | ⭐ 6.8k | `+2` | The Leek group guide to data sharing |
-| #2 | [**octocat/spoon-knife**](https://git.zoyku.com/zh/repo/octocat/spoon-knife) | `HTML` | ⭐ 14.3k | `+20` | This repo is for demonstration purposes only. |
+| #1 | [**jtleek/datasharing**](https://git.zoyku.com/zh/repo/jtleek/datasharing) | `Other` | ⭐ 6.8k | `+3` | The Leek group guide to data sharing |
+| #2 | [**octocat/spoon-knife**](https://git.zoyku.com/zh/repo/octocat/spoon-knife) | `HTML` | ⭐ 14.3k | `+37` | This repo is for demonstration purposes only. |
 | #3 | [**rdpeng/programmingassignment2**](https://git.zoyku.com/zh/repo/rdpeng/programmingassignment2) | `R` | ⭐ 898 | `+0` | Repository for Programming Assignment 2 for R Programming on Coursera |
-| #4 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.6k | `+7.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
-| #5 | [**firstcontributions/first-contributions**](https://git.zoyku.com/zh/repo/firstcontributions/first-contributions) | `Other` | ⭐ 57.1k | `+60` | Help beginners to contribute to open source projects |
-| #6 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-56` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
-| #7 | [**theodinproject/css-exercises**](https://git.zoyku.com/zh/repo/theodinproject/css-exercises) | `HTML` | ⭐ 2.7k | `+0` | — |
+| #4 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.7k | `+6.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
+| #5 | [**firstcontributions/first-contributions**](https://git.zoyku.com/zh/repo/firstcontributions/first-contributions) | `Other` | ⭐ 57.1k | `+51` | Help beginners to contribute to open source projects |
+| #6 | [**ultraworkers/claw-code**](https://git.zoyku.com/zh/repo/ultraworkers/claw-code) | `Rust` | ⭐ 194.6k | `+-44` | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex  |
+| #7 | [**theodinproject/css-exercises**](https://git.zoyku.com/zh/repo/theodinproject/css-exercises) | `HTML` | ⭐ 2.7k | `+-2` | — |
 | #8 | [**k1tbyte/wand-enhancer**](https://git.zoyku.com/zh/repo/k1tbyte/wand-enhancer) | `C#` | ⭐ 33.7k | `—` | Advanced UX and interoperability extension for Wand (WeMod) app |
 | #9 | [**pierian-data/complete-python-3-bootcamp**](https://git.zoyku.com/zh/repo/pierian-data/complete-python-3-bootcamp) | `Jupyter Notebook` | ⭐ 29.8k | `+0` | Course Files for Complete Python 3 Bootcamp Course on Udemy |
 | #10 | [**smartthingscommunity/smartthingspublic**](https://git.zoyku.com/zh/repo/smartthingscommunity/smartthingspublic) | `Groovy` | ⭐ 2.7k | `+0` | SmartThings open-source DeviceType Handlers and SmartApps code |
-| #11 | [**jwasham/coding-interview-university**](https://git.zoyku.com/zh/repo/jwasham/coding-interview-university) | `Other` | ⭐ 365.5k | `+259` | A complete computer science study plan to become a software engineer. |
-| #12 | [**openclaw/openclaw**](https://git.zoyku.com/zh/repo/openclaw/openclaw) | `TypeScript` | ⭐ 395.9k | `+340` | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| #13 | [**github/gitignore**](https://git.zoyku.com/zh/repo/github/gitignore) | `Other` | ⭐ 176.7k | `+226` | A collection of useful .gitignore templates |
+| #11 | [**jwasham/coding-interview-university**](https://git.zoyku.com/zh/repo/jwasham/coding-interview-university) | `Other` | ⭐ 365.6k | `+214` | A complete computer science study plan to become a software engineer. |
+| #12 | [**openclaw/openclaw**](https://git.zoyku.com/zh/repo/openclaw/openclaw) | `TypeScript` | ⭐ 395.9k | `+299` | The AI that really does things. Any OS. Any Platform. The lobster way. |
+| #13 | [**github/gitignore**](https://git.zoyku.com/zh/repo/github/gitignore) | `Other` | ⭐ 176.7k | `+222` | A collection of useful .gitignore templates |
 | #14 | [**twbs/bootstrap**](https://git.zoyku.com/zh/repo/twbs/bootstrap) | `JavaScript` | ⭐ 175.2k | `+38` | The most popular HTML, CSS, and JavaScript framework for developing respons |
-| #15 | [**tensorflow/tensorflow**](https://git.zoyku.com/zh/repo/tensorflow/tensorflow) | `C++` | ⭐ 201.5k | `+-474` | An Open Source Machine Learning Framework for Everyone |
+| #15 | [**tensorflow/tensorflow**](https://git.zoyku.com/zh/repo/tensorflow/tensorflow) | `C++` | ⭐ 201.5k | `+-518` | An Open Source Machine Learning Framework for Everyone |
 | #16 | [**nightscout/cgm-remote-monitor**](https://git.zoyku.com/zh/repo/nightscout/cgm-remote-monitor) | `JavaScript` | ⭐ 2.9k | `+1` | nightscout web monitor |
-| #17 | [**github/docs**](https://git.zoyku.com/zh/repo/github/docs) | `TypeScript` | ⭐ 21.7k | `+61` | The open-source repo for docs.github.com |
-| #18 | [**microsoft/generative-ai-for-beginners**](https://git.zoyku.com/zh/repo/microsoft/generative-ai-for-beginners) | `Jupyter Notebook` | ⭐ 125.1k | `+416` | 21 Lessons, Get Started Building with Generative AI |
-| #19 | [**ebookfoundation/free-programming-books**](https://git.zoyku.com/zh/repo/ebookfoundation/free-programming-books) | `Python` | ⭐ 403.5k | `+566` | :books: Freely available programming books |
-| #20 | [**torvalds/linux**](https://git.zoyku.com/zh/repo/torvalds/linux) | `C` | ⭐ 257.8k | `+330` | Linux kernel source tree |
+| #17 | [**github/docs**](https://git.zoyku.com/zh/repo/github/docs) | `TypeScript` | ⭐ 21.7k | `+54` | The open-source repo for docs.github.com |
+| #18 | [**microsoft/generative-ai-for-beginners**](https://git.zoyku.com/zh/repo/microsoft/generative-ai-for-beginners) | `Jupyter Notebook` | ⭐ 125.1k | `+375` | 21 Lessons, Get Started Building with Generative AI |
+| #19 | [**ebookfoundation/free-programming-books**](https://git.zoyku.com/zh/repo/ebookfoundation/free-programming-books) | `Python` | ⭐ 403.5k | `+440` | :books: Freely available programming books |
+| #20 | [**torvalds/linux**](https://git.zoyku.com/zh/repo/torvalds/linux) | `C` | ⭐ 257.8k | `+189` | Linux kernel source tree |
 
 ---
 
@@ -601,26 +601,26 @@
 
 | 排名 | 开源项目 | 语言 | 累计 Stars | 冲刺动能 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**nvlabs/sana**](https://git.zoyku.com/zh/repo/nvlabs/sana) | `Python` | ⭐ 10.0k | `+1` | SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference |
-| #2 | [**php-memcached-dev/php-memcached**](https://git.zoyku.com/zh/repo/php-memcached-dev/php-memcached) | `C` | ⭐ 999 | `+1` | memcached extension based on libmemcached library |
-| #3 | [**wiglenet/wigle-wifi-wardriving**](https://git.zoyku.com/zh/repo/wiglenet/wigle-wifi-wardriving) | `Java` | ⭐ 999 | `+1` | Nethugging client for Android, from wigle.net |
-| #4 | [**otto-torino/django-baton**](https://git.zoyku.com/zh/repo/otto-torino/django-baton) | `Python` | ⭐ 999 | `+1` | A cool, modern and responsive django admin application based on bootstrap 5 |
-| #5 | [**world-class/repl**](https://git.zoyku.com/zh/repo/world-class/repl) | `SCSS` | ⭐ 999 | `+1` | The Learning Hub for UoL's Online CS Students |
-| #6 | [**keras-team/keras-hub**](https://git.zoyku.com/zh/repo/keras-team/keras-hub) | `Python` | ⭐ 999 | `+1` | Pretrained model hub for Keras 3. |
-| #7 | [**crystal-bit/godot-game-template**](https://git.zoyku.com/zh/repo/crystal-bit/godot-game-template) | `GDScript` | ⭐ 999 | `+1` | Generic template for Godot games |
-| #8 | [**ofou/graham-essays**](https://git.zoyku.com/zh/repo/ofou/graham-essays) | `Python` | ⭐ 999 | `+1` | Download the full collection of Paul Graham essays in EPUB, PDF & Markdown  |
-| #9 | [**geerlingguy/my-backup-plan**](https://git.zoyku.com/zh/repo/geerlingguy/my-backup-plan) | `Shell` | ⭐ 999 | `+1` | How I back up all my data. |
-| #10 | [**nnjeim/world**](https://git.zoyku.com/zh/repo/nnjeim/world) | `PHP` | ⭐ 999 | `+1` | A Laravel package which provides a list of the countries, states, cities, c |
-| #11 | [**mk-minchul/adaface**](https://git.zoyku.com/zh/repo/mk-minchul/adaface) | `Jupyter Notebook` | ⭐ 999 | `+1` | — |
-| #12 | [**peter-kish/gloot**](https://git.zoyku.com/zh/repo/peter-kish/gloot) | `GDScript` | ⭐ 999 | `+1` | A universal inventory system for the Godot game engine. |
-| #13 | [**samber/oops**](https://git.zoyku.com/zh/repo/samber/oops) | `Go` | ⭐ 999 | `+1` | Error handling library with context, assertion, stack trace and source frag |
-| #14 | [**anyproto/anytype-kotlin**](https://git.zoyku.com/zh/repo/anyproto/anytype-kotlin) | `Kotlin` | ⭐ 999 | `+1` | Official Anytype client for Android |
-| #15 | [**0ct0sec/m5porkchop**](https://git.zoyku.com/zh/repo/0ct0sec/m5porkchop) | `C++` | ⭐ 999 | `+1` | ON NO! Someone put an RPG in a packet sniffer |
-| #16 | [**emotixco/claude-skills-founder**](https://git.zoyku.com/zh/repo/emotixco/claude-skills-founder) | `Markdown` | ⭐ 999 | `+1` | Claude Code skills for startup founders — product briefs, competitor analys |
-| #17 | [**markrahq/markra**](https://git.zoyku.com/zh/repo/markrahq/markra) | `TypeScript` | ⭐ 999 | `+1` | A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Y |
-| #18 | [**lfzk550/fanzha-ai-proxy**](https://git.zoyku.com/zh/repo/lfzk550/fanzha-ai-proxy) | `Other` | ⭐ 999 | `+1` | 国家反诈AI API 转 OpenAI 兼容格式反向代理服务 \|\| 仅学习用途 |
-| #19 | [**kitlangton/scrawl**](https://git.zoyku.com/zh/repo/kitlangton/scrawl) | `Rust` | ⭐ 999 | `+1` | Show an agent a problem: mark up, record, send |
-| #20 | [**nace-ai/kapitsa**](https://git.zoyku.com/zh/repo/nace-ai/kapitsa) | `C++` | ⭐ 999 | `+1` | Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron.  |
+| #1 | [**kanboard/kanboard**](https://git.zoyku.com/zh/repo/kanboard/kanboard) | `PHP` | ⭐ 10.0k | `+1` | Kanban project management software |
+| #2 | [**nvlabs/sana**](https://git.zoyku.com/zh/repo/nvlabs/sana) | `Python` | ⭐ 10.0k | `+1` | SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference |
+| #3 | [**php-memcached-dev/php-memcached**](https://git.zoyku.com/zh/repo/php-memcached-dev/php-memcached) | `C` | ⭐ 999 | `+1` | memcached extension based on libmemcached library |
+| #4 | [**wiglenet/wigle-wifi-wardriving**](https://git.zoyku.com/zh/repo/wiglenet/wigle-wifi-wardriving) | `Java` | ⭐ 999 | `+1` | Nethugging client for Android, from wigle.net |
+| #5 | [**otto-torino/django-baton**](https://git.zoyku.com/zh/repo/otto-torino/django-baton) | `Python` | ⭐ 999 | `+1` | A cool, modern and responsive django admin application based on bootstrap 5 |
+| #6 | [**jae-jae/camtd**](https://git.zoyku.com/zh/repo/jae-jae/camtd) | `JavaScript` | ⭐ 999 | `+1` | Chrome multi-threaded download manager extension,based on Aria2 and AriaNg. |
+| #7 | [**world-class/repl**](https://git.zoyku.com/zh/repo/world-class/repl) | `SCSS` | ⭐ 999 | `+1` | The Learning Hub for UoL's Online CS Students |
+| #8 | [**openjdk/jmc**](https://git.zoyku.com/zh/repo/openjdk/jmc) | `Java` | ⭐ 999 | `+1` | https://openjdk.org/projects/jmc OpenJDK Mission Control, a production time |
+| #9 | [**keras-team/keras-hub**](https://git.zoyku.com/zh/repo/keras-team/keras-hub) | `Python` | ⭐ 999 | `+1` | Pretrained model hub for Keras 3. |
+| #10 | [**crystal-bit/godot-game-template**](https://git.zoyku.com/zh/repo/crystal-bit/godot-game-template) | `GDScript` | ⭐ 999 | `+1` | Generic template for Godot games |
+| #11 | [**ofou/graham-essays**](https://git.zoyku.com/zh/repo/ofou/graham-essays) | `Python` | ⭐ 999 | `+1` | Download the full collection of Paul Graham essays in EPUB, PDF & Markdown  |
+| #12 | [**geerlingguy/my-backup-plan**](https://git.zoyku.com/zh/repo/geerlingguy/my-backup-plan) | `Shell` | ⭐ 999 | `+1` | How I back up all my data. |
+| #13 | [**nnjeim/world**](https://git.zoyku.com/zh/repo/nnjeim/world) | `PHP` | ⭐ 999 | `+1` | A Laravel package which provides a list of the countries, states, cities, c |
+| #14 | [**mk-minchul/adaface**](https://git.zoyku.com/zh/repo/mk-minchul/adaface) | `Jupyter Notebook` | ⭐ 999 | `+1` | — |
+| #15 | [**pacak/cargo-show-asm**](https://git.zoyku.com/zh/repo/pacak/cargo-show-asm) | `Rust` | ⭐ 999 | `+1` | cargo subcommand showing the assembly, LLVM-IR and MIR generated for Rust c |
+| #16 | [**peter-kish/gloot**](https://git.zoyku.com/zh/repo/peter-kish/gloot) | `GDScript` | ⭐ 999 | `+1` | A universal inventory system for the Godot game engine. |
+| #17 | [**samber/oops**](https://git.zoyku.com/zh/repo/samber/oops) | `Go` | ⭐ 999 | `+1` | Error handling library with context, assertion, stack trace and source frag |
+| #18 | [**anyproto/anytype-kotlin**](https://git.zoyku.com/zh/repo/anyproto/anytype-kotlin) | `Kotlin` | ⭐ 999 | `+1` | Official Anytype client for Android |
+| #19 | [**ven-coder/assists**](https://git.zoyku.com/zh/repo/ven-coder/assists) | `Java` | ⭐ 999 | `+1` | Android无障碍服务（AccessibilityService）开发框架，Android自动化脚本框架，快速开发复杂自动化任务、远程协助、监听等 |
+| #20 | [**oficcejo/tdx-api**](https://git.zoyku.com/zh/repo/oficcejo/tdx-api) | `Go` | ⭐ 999 | `+1` | tdx通达信实时数据查询及api接口，docker本地部署，支持32个接口- **实时行情** - 五档买卖盘口、最新价、涨跌幅 - **K线数据** |
 
 ---
 
@@ -630,79 +630,79 @@
 ### 🔹 JAVASCRIPT
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.2k | `+4.3k` | Makes your AI agent think like the laziest senior dev in the room. The best |
-| #2 | [**ersinkoc/phonebox**](https://git.zoyku.com/zh/repo/ersinkoc/phonebox) | `JavaScript` | ⭐ 14.2k | `+4.2k` | Turn an old Android phone into a customizable desk panel and touch control  |
-| #3 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+4.1k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
-| #4 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.0k | `+3.9k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
-| #5 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.1k | `+3.5k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
+| #1 | [**tt-a1i/archify**](https://git.zoyku.com/zh/repo/tt-a1i/archify) | `JavaScript` | ⭐ 106.3k | `+3.9k` | Turn any idea, plan, or codebase into an interactive diagram or one-page an |
+| #2 | [**dietrichgebert/ponytail**](https://git.zoyku.com/zh/repo/dietrichgebert/ponytail) | `JavaScript` | ⭐ 207.3k | `+3.7k` | Makes your AI agent think like the laziest senior dev in the room. The best |
+| #3 | [**ersinkoc/phonebox**](https://git.zoyku.com/zh/repo/ersinkoc/phonebox) | `JavaScript` | ⭐ 14.3k | `+3.6k` | Turn an old Android phone into a customizable desk panel and touch control  |
+| #4 | [**ebony-vinyl/dsh-our-free-model**](https://git.zoyku.com/zh/repo/ebony-vinyl/dsh-our-free-model) | `JavaScript` | ⭐ 96.1k | `+3.2k` | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模 |
+| #5 | [**lemomo-ai/lemo-opuscar**](https://git.zoyku.com/zh/repo/lemomo-ai/lemo-opuscar) | `JavaScript` | ⭐ 27.2k | `+3.0k` | A toolbox of film styles made in code for Claude Code: 99 ready to use, and |
 
 ### 🔹 TYPESCRIPT
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.2k | `+17.0k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
-| #2 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.6k | `+7.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
-| #3 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.3k | `+3.9k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
-| #4 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.5k | `+3.5k` | Open-source AI video editor: edit your own footage, or create and remake an |
-| #5 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.3k | `+2.6k` | DeepSeek Harness: Everything is a Plugin. |
+| #1 | [**stablyai/orca**](https://git.zoyku.com/zh/repo/stablyai/orca) | `TypeScript` | ⭐ 166.7k | `+15.3k` | Orca lets you run a fleet of bots with your own subscription (e.g. Claude C |
+| #2 | [**morluto/rea**](https://git.zoyku.com/zh/repo/morluto/rea) | `TypeScript` | ⭐ 493.7k | `+6.6k` | Reverse engineer anything, Reimagine everything. RE anything from app behav |
+| #3 | [**firecrawl/firecrawl**](https://git.zoyku.com/zh/repo/firecrawl/firecrawl) | `TypeScript` | ⭐ 218.4k | `+3.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It c |
+| #4 | [**heygen-com/hyperframes**](https://git.zoyku.com/zh/repo/heygen-com/hyperframes) | `TypeScript` | ⭐ 97.6k | `+2.9k` | Open-source AI video editor: edit your own footage, or create and remake an |
+| #5 | [**deepseek-ai/deepseek-harness**](https://git.zoyku.com/zh/repo/deepseek-ai/deepseek-harness) | `TypeScript` | ⭐ 292.4k | `+2.2k` | DeepSeek Harness: Everything is a Plugin. |
 
 ### 🔹 PYTHON
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**elementalsouls/claude-bughunter**](https://git.zoyku.com/zh/repo/elementalsouls/claude-bughunter) | `Python` | ⭐ 36.7k | `+5.2k` | A Claude Code skill bundle for bug hunting and external red-team work - 85  |
-| #2 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.1k | `+4.2k` | An AI skill that provides design intelligence for building professional UI/ |
-| #3 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.3k | `+3.5k` | The #1 agentic social search engine. AI agent skill that researches any top |
-| #4 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.6k | `+3.2k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
-| #5 | [**zhouxiaoka/autoclip**](https://git.zoyku.com/zh/repo/zhouxiaoka/autoclip) | `Python` | ⭐ 23.3k | `+3.2k` | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & M |
+| #1 | [**elementalsouls/claude-bughunter**](https://git.zoyku.com/zh/repo/elementalsouls/claude-bughunter) | `Python` | ⭐ 36.8k | `+3.8k` | A Claude Code skill bundle for bug hunting and external red-team work - 85  |
+| #2 | [**nextlevelbuilder/ui-ux-pro-max-skill**](https://git.zoyku.com/zh/repo/nextlevelbuilder/ui-ux-pro-max-skill) | `Python` | ⭐ 161.2k | `+3.7k` | An AI skill that provides design intelligence for building professional UI/ |
+| #3 | [**mvanhorn/last30days-skill**](https://git.zoyku.com/zh/repo/mvanhorn/last30days-skill) | `Python` | ⭐ 82.4k | `+2.9k` | The #1 agentic social search engine. AI agent skill that researches any top |
+| #4 | [**debpalash/voicestudio**](https://git.zoyku.com/zh/repo/debpalash/voicestudio) | `Python` | ⭐ 124.7k | `+2.9k` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice  |
+| #5 | [**zhouxiaoka/autoclip**](https://git.zoyku.com/zh/repo/zhouxiaoka/autoclip) | `Python` | ⭐ 23.4k | `+2.5k` | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & M |
 
 ### 🔹 GO
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**baarai/artex**](https://git.zoyku.com/zh/repo/baarai/artex) | `Go` | ⭐ 34.8k | `+6.5k` | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnosti |
-| #2 | [**yetone/magpie**](https://git.zoyku.com/zh/repo/yetone/magpie) | `Go` | ⭐ 46.9k | `+2.6k` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Ki |
-| #3 | [**nwflower/reims-go**](https://git.zoyku.com/zh/repo/nwflower/reims-go) | `Go` | ⭐ 3.0k | `+1.6k` | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带 |
-| #4 | [**juliusbrussee/caveman**](https://git.zoyku.com/zh/repo/juliusbrussee/caveman) | `Go` | ⭐ 125.6k | `+1.4k` | why use many token when few token do trick. Skill + local proxy for coding  |
-| #5 | [**avelino/awesome-go**](https://git.zoyku.com/zh/repo/avelino/awesome-go) | `Go` | ⭐ 198.4k | `+1.4k` | A curated list of awesome Go frameworks, libraries and software |
+| #1 | [**baarai/artex**](https://git.zoyku.com/zh/repo/baarai/artex) | `Go` | ⭐ 34.9k | `+5.2k` | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnosti |
+| #2 | [**yetone/magpie**](https://git.zoyku.com/zh/repo/yetone/magpie) | `Go` | ⭐ 47.0k | `+2.1k` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Ki |
+| #3 | [**avelino/awesome-go**](https://git.zoyku.com/zh/repo/avelino/awesome-go) | `Go` | ⭐ 198.5k | `+1.3k` | A curated list of awesome Go frameworks, libraries and software |
+| #4 | [**juliusbrussee/caveman**](https://git.zoyku.com/zh/repo/juliusbrussee/caveman) | `Go` | ⭐ 125.7k | `+1.2k` | why use many token when few token do trick. Skill + local proxy for coding  |
+| #5 | [**alibaba/open-code-review**](https://git.zoyku.com/zh/repo/alibaba/open-code-review) | `Go` | ⭐ 59.0k | `+1.1k` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architect |
 
 ### 🔹 RUST
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.5k | `+3.6k` | Craft Anything: understand how any software works, and craft your own. |
-| #2 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 12.9k | `+3.5k` | Open source inference engine that spreads models across your GPU, RAM, and  |
-| #3 | [**xerj-org/xerj**](https://git.zoyku.com/zh/repo/xerj-org/xerj) | `Rust` | ⭐ 26.1k | `+3.0k` | AI search engine and MCP server for bots and agents. One Rust binary indexe |
-| #4 | [**erkamyaman/rust-anything**](https://git.zoyku.com/zh/repo/erkamyaman/rust-anything) | `Rust` | ⭐ 15.2k | `+2.7k` | Rewrite your app in Rust, piece by piece, checked against the original at e |
-| #5 | [**anefzaoui/misterdownloadmanager**](https://git.zoyku.com/zh/repo/anefzaoui/misterdownloadmanager) | `Rust` | ⭐ 22.4k | `+2.1k` | misterdownloadmanager: The ultimate open-source, clean-room download manage |
+| #1 | [**magnitudedev/magnitude**](https://git.zoyku.com/zh/repo/magnitudedev/magnitude) | `Rust` | ⭐ 13.2k | `+3.7k` | Open source inference engine that spreads models across your GPU, RAM, and  |
+| #2 | [**storytold/craft-anything**](https://git.zoyku.com/zh/repo/storytold/craft-anything) | `Rust` | ⭐ 50.6k | `+3.2k` | Craft Anything: understand how any software works, and craft your own. |
+| #3 | [**xerj-org/xerj**](https://git.zoyku.com/zh/repo/xerj-org/xerj) | `Rust` | ⭐ 26.3k | `+2.9k` | AI search engine and MCP server for bots and agents. One Rust binary indexe |
+| #4 | [**erkamyaman/rust-anything**](https://git.zoyku.com/zh/repo/erkamyaman/rust-anything) | `Rust` | ⭐ 15.3k | `+2.3k` | Rewrite your app in Rust, piece by piece, checked against the original at e |
+| #5 | [**anefzaoui/misterdownloadmanager**](https://git.zoyku.com/zh/repo/anefzaoui/misterdownloadmanager) | `Rust` | ⭐ 22.5k | `+1.8k` | misterdownloadmanager: The ultimate open-source, clean-room download manage |
 
 ### 🔹 JAVA
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | #1 | [**open-web-security/open-suite**](https://git.zoyku.com/zh/repo/open-web-security/open-suite) | `Java` | ⭐ 2.4k | `+1.2k` | Free and open-source web security testing suite: intercepting proxy, Repeat |
-| #2 | [**nationalsecurityagency/ghidra**](https://git.zoyku.com/zh/repo/nationalsecurityagency/ghidra) | `Java` | ⭐ 102.5k | `+608` | Ghidra is a software reverse engineering (SRE) framework |
-| #3 | [**termux/termux-app**](https://git.zoyku.com/zh/repo/termux/termux-app) | `Java` | ⭐ 66.6k | `+454` | Termux - a terminal emulator application for Android OS extendible by varie |
-| #4 | [**pilipala9919/marcomovie**](https://git.zoyku.com/zh/repo/pilipala9919/marcomovie) | `Java` | ⭐ 1.9k | `+324` | 由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPad |
-| #5 | [**teamnewpipe/newpipe**](https://git.zoyku.com/zh/repo/teamnewpipe/newpipe) | `Java` | ⭐ 41.3k | `+226` | A libre lightweight streaming front-end for Android. |
+| #2 | [**nationalsecurityagency/ghidra**](https://git.zoyku.com/zh/repo/nationalsecurityagency/ghidra) | `Java` | ⭐ 102.5k | `+549` | Ghidra is a software reverse engineering (SRE) framework |
+| #3 | [**termux/termux-app**](https://git.zoyku.com/zh/repo/termux/termux-app) | `Java` | ⭐ 66.6k | `+394` | Termux - a terminal emulator application for Android OS extendible by varie |
+| #4 | [**pilipala9919/marcomovie**](https://git.zoyku.com/zh/repo/pilipala9919/marcomovie) | `Java` | ⭐ 1.9k | `+291` | 由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPad |
+| #5 | [**teamnewpipe/newpipe**](https://git.zoyku.com/zh/repo/teamnewpipe/newpipe) | `Java` | ⭐ 41.3k | `+206` | A libre lightweight streaming front-end for Android. |
 
 ### 🔹 C
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**justvugg/colibri**](https://git.zoyku.com/zh/repo/justvugg/colibri) | `C` | ⭐ 55.4k | `+1.2k` | A hierarchical inference engine for frontier MoE models: hot experts on the |
-| #2 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.7k | `+1.0k` | — |
-| #3 | [**genymobile/scrcpy**](https://git.zoyku.com/zh/repo/genymobile/scrcpy) | `C` | ⭐ 156.9k | `+611` | Display and control your Android device |
-| #4 | [**zagitta/gpu-unlock**](https://git.zoyku.com/zh/repo/zagitta/gpu-unlock) | `C` | ⭐ 22.2k | `+508` | Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards |
-| #5 | [**ffmpeg/ffmpeg**](https://git.zoyku.com/zh/repo/ffmpeg/ffmpeg) | `C` | ⭐ 69.1k | `+502` | Mirror of https://git.ffmpeg.org/ffmpeg.git |
+| #1 | [**justvugg/colibri**](https://git.zoyku.com/zh/repo/justvugg/colibri) | `C` | ⭐ 55.5k | `+1.2k` | A hierarchical inference engine for frontier MoE models: hot experts on the |
+| #2 | [**igawa6/peanuts-native**](https://git.zoyku.com/zh/repo/igawa6/peanuts-native) | `C` | ⭐ 2.8k | `+857` | — |
+| #3 | [**genymobile/scrcpy**](https://git.zoyku.com/zh/repo/genymobile/scrcpy) | `C` | ⭐ 156.9k | `+518` | Display and control your Android device |
+| #4 | [**zagitta/gpu-unlock**](https://git.zoyku.com/zh/repo/zagitta/gpu-unlock) | `C` | ⭐ 22.2k | `+446` | Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards |
+| #5 | [**ffmpeg/ffmpeg**](https://git.zoyku.com/zh/repo/ffmpeg/ffmpeg) | `C` | ⭐ 69.2k | `+423` | Mirror of https://git.ffmpeg.org/ffmpeg.git |
 
 ### 🔹 C++
 | 排名 | 开源项目 | 语言 | 累计 Stars | 周增量 | 项目简介 |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| #1 | [**niko1221/strata**](https://git.zoyku.com/zh/repo/niko1221/strata) | `C++` | ⭐ 57.6k | `+7.8k` | Big AI models on any consumer hardware: one-click install for Windows / Lin |
-| #2 | [**kunkundi/crossdesk**](https://git.zoyku.com/zh/repo/kunkundi/crossdesk) | `C++` | ⭐ 12.7k | `+2.8k` | A lightweight, cross-platform remote desktop software with support for Web  |
-| #3 | [**jesdga95/basalt**](https://git.zoyku.com/zh/repo/jesdga95/basalt) | `C++` | ⭐ 4.5k | `+2.0k` | Local inference engine optimized for NVIDIA Blackwell |
+| #1 | [**niko1221/strata**](https://git.zoyku.com/zh/repo/niko1221/strata) | `C++` | ⭐ 57.8k | `+7.8k` | Big AI models on any consumer hardware: one-click install for Windows / Lin |
+| #2 | [**jesdga95/basalt**](https://git.zoyku.com/zh/repo/jesdga95/basalt) | `C++` | ⭐ 4.6k | `+2.0k` | Local inference engine optimized for NVIDIA Blackwell |
+| #3 | [**edge0-ai/edge0**](https://git.zoyku.com/zh/repo/edge0-ai/edge0) | `C++` | ⭐ 11.8k | `+1.8k` | Device-native foundation models: 145B on a laptop, 35B on a phone. Latent M |
 | #4 | [**bitcoin/bitcoin**](https://git.zoyku.com/zh/repo/bitcoin/bitcoin) | `C++` | ⭐ 92.2k | `+1.4k` | Bitcoin Core integration/staging tree |
-| #5 | [**ggml-org/llama.cpp**](https://git.zoyku.com/zh/repo/ggml-org/llama.cpp) | `C++` | ⭐ 138.2k | `+1.3k` | LLM inference in C/C++ |
+| #5 | [**ggml-org/llama.cpp**](https://git.zoyku.com/zh/repo/ggml-org/llama.cpp) | `C++` | ⭐ 138.3k | `+1.3k` | LLM inference in C/C++ |
 
 ---
 
 ## 📂 历史快照目录 (Archive History)
-- 📅 [浏览当日纯净快照: `2026-12-08.md` (点击直达)](./daily/2026/2026-12/2026-12-08.md)
+- 📅 [浏览当日纯净快照: `2026-12-09.md` (点击直达)](./daily/2026/2026-12/2026-12-09.md)
 - 📊 [浏览本周快照: `2026-W50.md` (点击直达)](./weekly/2026/2026-W50.md)
 - 🌐 [更多 34 张分榜与历史时间轴 (访问官方站点)](https://git.zoyku.com/zh/history)
 
